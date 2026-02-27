@@ -1,0 +1,402 @@
+{
+  "buttons": {
+    "add": "添加",
+    "cancel": "取消",
+    "save": "保存"
+  },
+  "credentials": {
+    "apiKey": "API密钥",
+    "apiSecret": "API 密钥",
+    "apiPassphrase": "API 密码",
+    "description": "管理外部服务的 API 密钥和凭据",
+    "enterValue": "输入值...",
+    "title": "API 凭证管理",
+    "save": "保存",
+    "test": "测试",
+    "delete": "删除",
+    "show": "显示",
+    "hide": "隐藏",
+    "providers": {
+      "fred": {
+        "label": "FRED API 密钥",
+        "description": "美联储经济数据"
+      },
+      "alphaVantage": {
+        "label": "Alpha Vantage API 密钥",
+        "description": "股票和加密货币数据"
+      },
+      "coinGecko": {
+        "label": "CoinGecko API 密钥",
+        "description": "加密货币数据"
+      },
+      "nasdaq": {
+        "label": "纳斯达克 API 密钥",
+        "description": "纳斯达克市场数据"
+      },
+      "financialModelingPrep": {
+        "label": "Financial Modeling Prep",
+        "description": "财务报表和比率"
+      },
+      "openRouter": {
+        "label": "OpenRouter API 密钥",
+        "description": "访问 400+ 个提供商的 AI 模型（模型库）"
+      }
+    }
+  },
+  "footer": {
+    "database": "数据库：SQLite",
+    "secureStorage": "所有数据都安全地存储在fincept_terminal.db中",
+    "storage": "存储：基于文件",
+    "title": "设置"
+  },
+  "language": {
+    "currentLanguage": "CURRENT LANGUAGE",
+    "selectLanguage": "Select your preferred language for the terminal interface",
+    "title": "LANGUAGE SETTINGS"
+  },
+  "llm": {
+    "connected": "连接",
+    "disconnected": "已断开连接",
+    "title": "大语言模型配置",
+    "description": "配置 AI 提供商、模型和全局设置",
+    "save": "保存配置",
+    "saving": "保存中...",
+    "saveSuccess": "LLM 配置保存成功",
+    "saveError": "保存 LLM 配置失败",
+    "selectProvider": "选择 AI 提供商",
+    "providers": {
+      "fincept": {
+        "label": "Fincept",
+        "description": "使用会话 API 密钥自动配置"
+      },
+      "ollama": {
+        "label": "Ollama",
+        "description": "通过 Ollama 使用本地模型"
+      },
+      "openai": {
+        "label": "OpenAI",
+        "description": "GPT 模型 (gpt-4, gpt-3.5 等)"
+      },
+      "anthropic": {
+        "label": "Anthropic",
+        "description": "Claude 模型 (claude-3, claude-2 等)"
+      },
+      "google": {
+        "label": "Google AI",
+        "description": "Gemini 模型 (gemini-pro 等)"
+      },
+      "deepseek": {
+        "label": "DeepSeek",
+        "description": "DeepSeek 模型 (deepseek-chat, deepseek-reasoner)"
+      },
+      "meta-llama": {
+        "label": "Meta (Llama)",
+        "description": "通过 Meta API 使用 Llama 模型"
+      },
+      "mistralai": {
+        "label": "Mistral AI",
+        "description": "Mistral 模型 (mistral-large 等)"
+      },
+      "x-ai": {
+        "label": "xAI (Grok)",
+        "description": "通过 xAI 使用 Grok 模型"
+      },
+      "cohere": {
+        "label": "Cohere",
+        "description": "Cohere 模型 (command, embed)"
+      },
+      "qwen": {
+        "label": "Qwen (Alibaba)",
+        "description": "通过阿里云使用 Qwen 模型"
+      },
+      "nvidia": {
+        "label": "NVIDIA",
+        "description": "NVIDIA NIM 模型"
+      },
+      "microsoft": {
+        "label": "Microsoft",
+        "description": "Azure OpenAI 模型"
+      },
+      "perplexity": {
+        "label": "Perplexity",
+        "description": "Perplexity AI 模型"
+      },
+      "groq": {
+        "label": "Groq",
+        "description": "通过 Groq 实现快速推理"
+      },
+      "openrouter": {
+        "label": "OpenRouter",
+        "description": "多模型的统一 API"
+      },
+      "ai21": {
+        "label": "AI21 Labs",
+        "description": "Jurassic 模型 (jamba, j2)"
+      },
+      "nousresearch": {
+        "label": "Nous Research",
+        "description": "Nous Hermes 模型"
+      },
+      "cognitivecomputations": {
+        "label": "Cognitive Computations",
+        "description": "Cognitive 模型"
+      }
+    },
+    "fields": {
+      "apiKey": "API 密钥",
+      "baseUrl": "基础 URL",
+      "model": "模型",
+      "provider": "提供商"
+    },
+    "actions": {
+      "addModel": "添加模型",
+      "deleteModel": "删除模型",
+      "toggleModel": "切换模型",
+      "refreshModels": "刷新模型列表",
+      "testConnection": "测试连接"
+    },
+    "messages": {
+      "modelIdRequired": "模型 ID 是必需的",
+      "addModelSuccess": "模型配置已添加",
+      "addModelError": "添加模型配置失败",
+      "deleteModelSuccess": "模型配置已删除",
+      "deleteModelError": "删除模型配置失败",
+      "toggleModelError": "切换模型失败",
+      "fetchModelsError": "获取模型列表失败",
+      "noModelsAvailable": "此提供商没有可用模型",
+      "connectionError": "连接错误"
+    },
+    "globalSettings": {
+      "title": "全局设置",
+      "temperature": "温度",
+      "maxTokens": "最大令牌数",
+      "topP": "Top P",
+      "frequencyPenalty": "频率惩罚",
+      "presencePenalty": "存在惩罚"
+    }
+  },
+  "polymarket": {
+    "title": "POLYMARKET API 凭证",
+    "description": "管理交易和投资组合访问的 API 凭证",
+    "twoWays": "获取凭证的两种方式：",
+    "walletConnection": "钱包连接 - 从 MetaMask 自动生成",
+    "manualEntry": "手动输入 - 输入现有凭证",
+    "documentation": "文档",
+    "wallet": {
+      "title": "钱包连接",
+      "description": "连接 MetaMask 以自动生成 API 凭证",
+      "recommended": "推荐",
+      "connect": "连接 MetaMask",
+      "connecting": "连接中..."
+    },
+    "manual": {
+      "title": "手动输入",
+      "description": "输入现有 API 凭证",
+      "forExisting": "用于现有凭证"
+    },
+    "needHelp": "需要帮助？",
+    "noCredentials": "没有凭证？使用钱包连接自动生成",
+    "haveCredentials": "已有凭证？手动输入或从文件导入",
+    "security": "安全：凭证本地存储，绝不会发送到我们的服务器",
+    "visitDocs": "访问 Polymarket 文档了解更多信息",
+    "allFieldsRequired": "所有字段都是必需的",
+    "saved": "凭证保存成功！",
+    "deleted": "凭证已删除",
+    "copied": "已复制！",
+    "metaMaskNotDetected": "未检测到 MetaMask。请安装 MetaMask 以继续。",
+    "noAccounts": "未找到账户。请解锁 MetaMask。",
+    "signMessage": "请在 MetaMask 中签名消息...",
+    "generating": "正在生成 API 凭证...",
+    "generateFailed": "生成凭证失败",
+    "walletConnected": "钱包已连接",
+    "walletFailed": "连接钱包失败",
+    "deleteConfirm": "确定要删除 Polymarket 凭证吗？",
+    "importFailed": "导入凭证失败",
+    "noCredentialsToTest": "没有要测试的凭证",
+    "connectionSuccess": "连接成功！凭证有效。",
+    "invalidResponse": "API 返回无效响应",
+    "testFailed": "测试失败"
+  },
+  "sidebar": {
+    "appearance": "外观",
+    "backtesting": "回测",
+    "credentials": "API 凭证",
+    "dataSources": "数据来源",
+    "language": "语言",
+    "llm": "大语言模型配置",
+    "menu": "设置菜单",
+    "polymarket": "综合市场API",
+    "proxy": "代理",
+    "stockSymbols": "股票代码",
+    "storage": "存储和缓存",
+    "tabLayout": "选项卡布局"
+  },
+  "dataSources": {
+    "title": "数据来源",
+    "description": "管理 WebSocket 连接和 REST API 集成。创建别名以便在终端中轻松引用数据源。",
+    "total": "总计",
+    "websocket": "WebSocket",
+    "restApi": "REST API",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "search": "搜索数据源...",
+    "allTypes": "所有类型",
+    "refresh": "刷新",
+    "addSource": "添加数据源",
+    "loading": "加载数据源...",
+    "noDataSources": "暂无数据源",
+    "noMatch": "没有匹配筛选条件的数据源",
+    "createFirst": "创建第一个数据源",
+    "deleteConfirm": "删除此数据源？此操作无法撤销。",
+    "fillRequired": "请填写所有必填字段",
+    "createSuccess": "数据源创建成功",
+    "createError": "创建数据源失败",
+    "updateError": "更新数据源失败",
+    "deleteSuccess": "数据源删除成功",
+    "deleteError": "删除数据源失败",
+    "toggleError": "切换数据源失败",
+    "alias": "别名",
+    "displayName": "显示名称",
+    "provider": "提供商",
+    "channel": "频道",
+    "symbol": "代码",
+    "description": "描述"
+  },
+  "proxy": {
+    "title": "代理配置",
+    "description": "配置 HTTP/HTTPS 代理服务器",
+    "httpProxy": "HTTP 代理",
+    "httpsProxy": "HTTPS 代理",
+    "noProxy": "不使用代理",
+    "enabled": "已启用",
+    "disabled": "已禁用",
+    "save": "保存配置",
+    "saveSuccess": "代理配置已保存",
+    "test": "测试连接",
+    "testing": "测试中...",
+    "testSuccess": "连接测试成功",
+    "testFailed": "连接测试失败"
+  },
+  "backtesting": {
+    "title": "回测提供商",
+    "description": "管理回测引擎。在 Backtrader、VectorBT 和其他提供商之间无缝切换。",
+    "dataStorage": "数据存储位置",
+    "addProvider": "添加提供商",
+    "loading": "加载提供商...",
+    "loadError": "加载提供商失败",
+    "saveError": "保存提供商失败",
+    "activateError": "激活提供商失败",
+    "deleteConfirm": "确定要删除此提供商吗？",
+    "deleteSuccess": "提供商已删除",
+    "deleteError": "删除提供商失败",
+    "noProviders": "未配置提供商",
+    "configureFirst": "点击「添加提供商」配置您的第一个回测引擎",
+    "registeredProviders": "已注册提供商",
+    "activeProvider": "活动提供商",
+    "none": "无"
+  },
+  "stockSymbols": {
+    "title": "股票代码数据库",
+    "description": "下载和管理经纪商代码数据以进行快速离线搜索。符号数据包括股票、F&O、商品和货币衍生品。定期更新以获得最新的工具和有效期。",
+    "symbolDatabase": "代码数据库",
+    "update": "更新",
+    "updateAll": "更新全部",
+    "downloading": "下载中...",
+    "noData": "无数据",
+    "never": "从未",
+    "symbols": "代码",
+    "lastUpdated": "最后更新",
+    "updateFailed": "更新失败",
+    "cachedLocally": "代码数据缓存到本地以进行快速离线搜索。每天更新以获取最新的工具，包括新的 F&O 到期日。Angel One：约 70K 代码 / Fyers：约 100K 代码"
+  },
+  "storage": {
+    "aboutCache": "关于缓存",
+    "aboutCacheDesc": "缓存存储临时数据，如市场报价、新闻文章和API响应，以提高性能。清除缓存不会删除您的设置、凭证、投资组合或其他已保存的数据。应用程序将在您使用时自动重建缓存。",
+    "cacheActions": "缓存操作",
+    "cacheSize": "缓存大小",
+    "cacheStats": "缓存统计",
+    "categories": "分类",
+    "cleaning": "清理中...",
+    "cleanUp": "清理",
+    "clearAll": "清除所有缓存",
+    "clearAllBtn": "清除所有",
+    "clearAllConfirm": "确定要清除所有缓存数据吗？此操作无法撤销。",
+    "clearAllDesc": "清除所有缓存数据。这不会影响您的设置或已保存的数据。",
+    "clearExpired": "清除过期条目",
+    "clearExpiredDesc": "清除所有过期的缓存条目以释放空间",
+    "clearing": "清除中...",
+    "clickRefresh": "点击\"刷新\"加载缓存统计",
+    "description": "管理应用程序缓存和存储。清除缓存可以帮助解决问题并释放磁盘空间。",
+    "expiredEntries": "过期条目",
+    "refresh": "刷新",
+    "title": "存储与缓存管理",
+    "totalEntries": "总条目数"
+  },
+  "terminal": {
+    "baseFontSize": "基本字体大小",
+    "borderRadius": "",
+    "borderStyle": "",
+    "colorAccent": "",
+    "colorAlert": "",
+    "colorBackground": "",
+    "colorInfo": "",
+    "colorPanel": "",
+    "colorPrimary": "",
+    "colorPurple": "",
+    "colorSecondary": "",
+    "colorSuccess": "",
+    "colorText": "",
+    "colorTextMuted": "",
+    "colorTheme": "颜色主题",
+    "colorWarning": "",
+    "contentDensity": "",
+    "currentSettings": "字体设置",
+    "customColors": "",
+    "customColorsTitle": "",
+    "defaultTimezone": "默认时区",
+    "description": "自定义终端的视觉外观，包括字体、颜色、时区和键盘快捷键。",
+    "effects": "",
+    "enableGlow": "",
+    "enableItalic": "启用斜体样式",
+    "fontFamily": "字体系列",
+    "fontSizeLarge": "大（18 像素）",
+    "fontSizeSmall": "小（9 像素）",
+    "fontWeight": "字体粗细",
+    "functionKeys": "功能键映射",
+    "functionKeysDescription": "配置每个功能键 (F1-F12) 应触发哪个选项卡或操作。更改将反映在状态栏和键盘快捷键中。",
+    "glowIntensity": "",
+    "layoutSpacing": "",
+    "letterSpacing": "",
+    "lineHeight": "",
+    "livePreview": "实时预览",
+    "previewBody": "正文：实时市场分析和投资组合跟踪",
+    "previewSmall": "小文本：市场数据、时间戳和元数据",
+    "previewTitle": "FinCEPT 终端预览",
+    "reset": "重置",
+    "resetSuccess": "重置为默认外观和键映射",
+    "saveConfig": "保存配置",
+    "saveSuccess": "终端外观和按键映射已成功保存",
+    "statusAlert": "警报",
+    "statusConnected": "连接",
+    "statusWarning": "警告",
+    "timezoneDescription": "设置导航栏中显示的默认时区。仪表板小部件可以使用自己的时区设置。",
+    "title": "终端外观",
+    "weightBold": "粗体 (700)",
+    "weightNormal": "普通 (400)",
+    "weightSemibold": "半粗体 (600)",
+    "widgetOpacity": ""
+  },
+  "terminalConfig": {
+    "deleteSection": "删除",
+    "headerTabs": "标题选项卡（主选项卡栏）",
+    "headerTabsDesc": "拖动以重新排序。这些选项卡显示在主标题导航中。",
+    "moveTo": "移至▼",
+    "newSection": "新部分",
+    "noTabsInSection": "此部分没有选项卡",
+    "resetToDefault": "重置为默认值",
+    "tip": "提示：拖动选项卡可对其重新排序。使用箭头按钮在标题和菜单部分之间移动选项卡。更改会自动保存。",
+    "title": "选项卡布局配置",
+    "toolbarSections": "工具栏菜单部分"
+  },
+  "title": "设置"
+}

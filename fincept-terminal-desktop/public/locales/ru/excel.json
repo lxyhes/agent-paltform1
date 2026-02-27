@@ -1,0 +1,11 @@
+{
+  "title": "Интеграция Excel",
+  "toolbar": {
+    "save": "Сохранить",
+    "import": "[RU] IMPORT",
+    "export": "[RU] EXPORT",
+    "snapshot": "[RU] SNAPSHOT",
+    "history": "[RU] HISTORY",
+    "revert": "[RU] REVERT"
+  }
+}

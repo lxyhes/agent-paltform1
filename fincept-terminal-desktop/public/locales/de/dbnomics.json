@@ -1,0 +1,8 @@
+{
+  "title": "DBnomics Daten",
+  "toolbar": {
+    "fetch": "[DE] FETCH",
+    "refresh": "[DE] REFRESH",
+    "export": "[DE] EXPORT"
+  }
+}

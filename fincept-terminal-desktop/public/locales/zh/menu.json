@@ -1,0 +1,67 @@
+{
+  "topMenu": {
+    "file": "文件",
+    "navigate": "导航",
+    "view": "视图",
+    "help": "帮助"
+  },
+  "fileMenu": {
+    "newWorkspace": "新建工作区",
+    "openWorkspace": "打开工作区",
+    "saveWorkspace": "保存工作区",
+    "exportWorkspace": "导出工作区",
+    "importWorkspace": "导入工作区",
+    "exit": "退出"
+  },
+  "navigateMenu": {
+    "marketsAndData": "市场与数据",
+    "stockScreener": "股票筛选器",
+    "economics": "经济数据",
+    "dbnomics": "DBnomics",
+    "akshareData": "AKShare数据",
+    "asiaMarkets": "亚洲市场",
+    "relationshipMap": "关系图谱",
+    "tradingAndPortfolio": "交易与投资组合",
+    "equityTrading": "股票交易",
+    "alphaArena": "阿尔法竞技场",
+    "polymarket": "Polymarket",
+    "derivativesPricing": "衍生品定价",
+    "watchlist": "自选股",
+    "researchAndIntelligence": "研究与情报",
+    "equityResearch": "股票研究",
+    "aiQuantLab": "AI量化实验室",
+    "geopolitics": "地缘政治",
+    "maritimeIntelligence": "海事情报",
+    "3dVisualization": "3D可视化",
+    "factorHub": "A股因子分析 (FactorHub)",
+    "futureAgent": "期货AI交易 (FutureAgent)",
+    "tools": "工具",
+    "agentConfig": "代理配置",
+    "mcpServers": "MCP服务器",
+    "dataSources": "数据源",
+    "dataMapping": "数据映射",
+    "reportBuilder": "报告生成器",
+    "excelWorkbook": "Excel工作簿",
+    "tradeVisualization": "交易可视化",
+    "monitoring": "监控",
+    "notes": "笔记",
+    "settings": "设置",
+    "communityAndSupport": "社区与支持",
+    "forum": "论坛",
+    "marketplace": "市场",
+    "documentation": "文档",
+    "supportTickets": "支持工单"
+  },
+  "viewMenu": {
+    "fullscreen": "全屏",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "resetZoom": "重置缩放",
+    "toggleTheme": "切换主题"
+  },
+  "helpMenu": {
+    "aboutFincept": "关于 Fincept",
+    "checkForUpdates": "检查更新",
+    "logout": "退出登录"
+  }
+}

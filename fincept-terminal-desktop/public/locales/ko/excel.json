@@ -1,0 +1,11 @@
+{
+  "title": "Excel 통합",
+  "toolbar": {
+    "save": "저장",
+    "import": "[KO] IMPORT",
+    "export": "[KO] EXPORT",
+    "snapshot": "[KO] SNAPSHOT",
+    "history": "[KO] HISTORY",
+    "revert": "[KO] REVERT"
+  }
+}

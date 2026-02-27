@@ -1,0 +1,17 @@
+{
+  "title": "الملاحظات",
+  "header": {
+    "total": "[AR] TOTAL",
+    "favorites": "[AR] FAVORITES",
+    "words": "[AR] WORDS",
+    "refresh": "[AR] REFRESH"
+  },
+  "toolbar": {
+    "newNote": "ملاحظة جديدة",
+    "templates": "قوالب",
+    "favorites": "المفضلة",
+    "filters": "فلاتر",
+    "archived": "مؤرشفة",
+    "search": "[AR] Search notes, tags, tickers..."
+  }
+}

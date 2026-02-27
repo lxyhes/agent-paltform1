@@ -1,0 +1,33 @@
+{
+  "header": {
+    "mcpIntegration": "MCP集成",
+    "mcpTooltip": "配置MCP服务器和工具",
+    "newChat": "新对话",
+    "settings": "设置",
+    "settingsTooltip": "前往设置页面配置LLM提供商"
+  },
+  "history": {
+    "clearAll": "清除全部",
+    "deleteAll": "删除所有会话",
+    "sessions": "会话列表"
+  },
+  "input": {
+    "placeholder": "询问股票、市场、分析...",
+    "send": "发送"
+  },
+  "messages": {
+    "thinking": "思考中...",
+    "typing": "AI 正在输入..."
+  },
+  "panel": {
+    "dataContexts": "数据上下文",
+    "quickPrompts": "快捷提示",
+    "systemInfo": "系统信息"
+  },
+  "sidebar": {
+    "deleteSession": "删除会话",
+    "renameSession": "重命名会话"
+  },
+  "subtitle": "金融智能系统",
+  "title": "AI 对话助手"
+}

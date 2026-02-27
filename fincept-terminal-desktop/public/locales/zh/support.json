@@ -1,0 +1,32 @@
+{
+  "auth": {
+    "loginMessage": "请登录以访问支持工单",
+    "required": "需要登录"
+  },
+  "buttons": {
+    "backToList": "返回列表",
+    "createTicket": "创建工单",
+    "refresh": "刷新"
+  },
+  "create": {
+    "title": "创建新工单"
+  },
+  "demo": {
+    "badge": "演示"
+  },
+  "header": {
+    "open": "待处理",
+    "resolved": "已解决",
+    "tickets": "工单"
+  },
+  "list": {
+    "loading": "加载工单中...",
+    "noTickets": "暂无工单。创建您的第一个工单开始！",
+    "supportTickets": "支持工单"
+  },
+  "status": {
+    "ready": "就绪",
+    "updating": "更新中"
+  },
+  "title": "支持工单"
+}

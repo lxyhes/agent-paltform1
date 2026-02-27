@@ -1,0 +1,11 @@
+{
+  "title": "Intégration Excel",
+  "toolbar": {
+    "save": "Enregistrer",
+    "import": "[FR] IMPORT",
+    "export": "[FR] EXPORT",
+    "snapshot": "[FR] SNAPSHOT",
+    "history": "[FR] HISTORY",
+    "revert": "[FR] REVERT"
+  }
+}

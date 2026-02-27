@@ -1,0 +1,19 @@
+{
+  "title": "レポートビルダー",
+  "header": {
+    "load": "[JA] Load",
+    "save": "[JA] Save",
+    "saving": "[JA] Saving...",
+    "exportPdf": "[JA] Export PDF",
+    "generating": "[JA] Generating..."
+  },
+  "components": {
+    "title": "[JA] ADD COMPONENTS"
+  },
+  "layout": {
+    "title": "[JA] LAYOUT"
+  },
+  "settings": {
+    "title": "[JA] SETTINGS"
+  }
+}

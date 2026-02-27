@@ -1,0 +1,17 @@
+{
+  "components": {
+    "title": "添加组件"
+  },
+  "header": {
+    "load": "加载",
+    "save": "保存",
+    "saving": "保存中..."
+  },
+  "layout": {
+    "title": "布局"
+  },
+  "settings": {
+    "title": "设置"
+  },
+  "title": "报告生成器"
+}

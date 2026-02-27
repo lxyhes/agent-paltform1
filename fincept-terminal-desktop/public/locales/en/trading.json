@@ -1,0 +1,8 @@
+{
+  "header": {
+    "terminal": "FINCEPT TERMINAL",
+    "selectBroker": "SELECT BROKER",
+    "paper": "PAPER",
+    "live": "LIVE"
+  }
+}

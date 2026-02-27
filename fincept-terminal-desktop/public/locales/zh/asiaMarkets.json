@@ -1,0 +1,95 @@
+{
+  "header": {
+    "title": "亚洲市场终端",
+    "endpoints": "398+ 接口",
+    "dbReady": "数据库就绪",
+    "buildDb": "构建数据库",
+    "building": "构建中..."
+  },
+  "regions": {
+    "CN_A": "中国A股",
+    "CN_B": "中国B股",
+    "HK": "香港",
+    "US": "美股"
+  },
+  "categories": {
+    "realtime": {
+      "name": "实时行情",
+      "description": "实时股价，A/B/HK/美股"
+    },
+    "historical": {
+      "name": "历史数据",
+      "description": "日线、分钟线、Tick、日内数据"
+    },
+    "financial": {
+      "name": "财务数据",
+      "description": "财务报表、盈利、分红"
+    },
+    "holders": {
+      "name": "股东数据",
+      "description": "股东、机构持仓"
+    },
+    "funds": {
+      "name": "资金流向",
+      "description": "资金流向、大宗交易、龙虎榜、IPO"
+    },
+    "board": {
+      "name": "板块数据",
+      "description": "行业、概念板块、排名"
+    },
+    "margin": {
+      "name": "融资融券/港股通",
+      "description": "融资融券、港股通、PE/PB"
+    },
+    "hot": {
+      "name": "热点资讯",
+      "description": "热门股票、新闻、ESG、情绪"
+    }
+  },
+  "sidebar": {
+    "endpoints": "个接口",
+    "searchPlaceholder": "搜索接口...",
+    "symbolLabel": "股票代码（股票专用接口）",
+    "symbolPlaceholder": "例如：600519, 00700, AAPL",
+    "loadingEndpoints": "加载接口中...",
+    "noEndpoints": "未找到接口"
+  },
+  "toolbar": {
+    "records": "条记录",
+    "table": "表格",
+    "json": "JSON",
+    "downloadCsv": "下载CSV",
+    "copyJson": "复制JSON",
+    "refresh": "刷新"
+  },
+  "dataDisplay": {
+    "loading": "加载数据中...",
+    "queryFailed": "查询失败",
+    "welcomeTitle": "亚洲市场数据终端",
+    "welcomeDescription": "访问398+股票数据接口，涵盖中国A/B股、香港和美股市场。从左侧面板选择类别和接口开始使用。",
+    "noData": "无数据返回",
+    "showingRecords": "显示 500 条，共 {total} 条记录",
+    "moreRecords": "... 还有 {count} 条记录"
+  },
+  "rightPanel": {
+    "favorites": "收藏",
+    "history": "历史",
+    "noFavorites": "暂无收藏。点击任意接口上的书签图标添加到此处。",
+    "noHistory": "暂无查询记录",
+    "rows": "行"
+  },
+  "quickStats": {
+    "title": "快速统计",
+    "endpoints": "接口",
+    "categories": "类别"
+  },
+  "statusBar": {
+    "version": "Fincept 终端 v{version}",
+    "platform": "亚洲市场数据平台",
+    "category": "类别",
+    "region": "区域",
+    "db": "数据库",
+    "ready": "就绪",
+    "notBuilt": "未构建"
+  }
+}

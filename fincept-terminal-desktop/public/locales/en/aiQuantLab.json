@@ -1,0 +1,138 @@
+{
+  "actions": {
+    "refreshStatus": "Refresh Status"
+  },
+  "backtesting": {
+    "annualReturn": "Annual Return",
+    "avgLoss": "Avg Loss",
+    "avgWin": "Avg Win",
+    "benchmark": "Benchmark",
+    "commission": "Commission (%)",
+    "configuration": "Backtest Configuration",
+    "description": "Test trading strategies using historical data",
+    "detailedResults": "Detailed Results",
+    "endDate": "End Date",
+    "error": "Backtest Error",
+    "export": "Export",
+    "initialCapital": "Initial Capital (USD)",
+    "instruments": "Instruments",
+    "maxDrawdown": "Max Drawdown",
+    "noResults": "No backtest results yet",
+    "noResultsDescription": "Configure strategy parameters and run a backtest to see performance metrics and trade analysis",
+    "performanceMetrics": "Performance Metrics",
+    "placeholder": {
+      "benchmark": "SPY"
+    },
+    "portfolioSettings": "Portfolio Settings",
+    "profitableTrades": "Profitable Trades",
+    "results": "Backtest Results",
+    "runBacktest": "Run Backtest",
+    "running": "Running...",
+    "sharpeRatio": "Sharpe Ratio",
+    "slippage": "Slippage (%)",
+    "startDate": "Start Date",
+    "strategies": {
+      "enhancedIndexing": "Enhanced Indexing",
+      "topkDropout": "Top-K Dropout",
+      "weightBased": "Weight-Based"
+    },
+    "strategyType": "Strategy Type",
+    "title": "Strategy Backtesting",
+    "topK": "Top K Positions",
+    "totalTrades": "Total Trades",
+    "tradeStatistics": "Trade Statistics",
+    "volatility": "Volatility",
+    "winRate": "Win Rate"
+  },
+  "descriptions": {
+    "backtesting": "Strategy backtesting with vectorbt",
+    "cfaQuant": "CFA Quantitative Methods",
+    "factorDiscovery": "AI-driven factor mining based on RD-Agent",
+    "ffnAnalytics": "Financial analysis with ffn",
+    "fortitudo": "Portfolio optimization",
+    "functime": "Time series forecasting",
+    "liveSignals": "Real-time trading signals and monitoring",
+    "modelLibrary": "Manage and deploy quantitative models",
+    "statsmodels": "Statistical modeling and analysis"
+  },
+  "factorDiscovery": {
+    "apiKey": "OpenAI API Key",
+    "apiKeyDescription": "Required for AI-driven factor generation",
+    "bestIC": "Best IC",
+    "budget": "Budget (USD)",
+    "copied": "Copied to clipboard!",
+    "copy": "Copy",
+    "deployToLive": "Deploy to Live Trading",
+    "discoveredFactors": "Discovered Factors",
+    "elapsedTime": "Elapsed Time",
+    "errors": {
+      "miningFailed": "Factor mining failed: ",
+      "missingFields": "Please provide task description and OpenAI API key",
+      "startError": "Error starting factor mining: ",
+      "startFailed": "Failed to start factor mining: ",
+      "unknown": "Unknown error"
+    },
+    "examples": {
+      "crossAsset": "Find correlation signals for commodity cross-asset trading",
+      "meanReversion": "Discover mean reversion signals in crypto markets",
+      "momentum": "Find earnings momentum factors with high IC in tech stocks",
+      "title": "Examples",
+      "volatility": "Generate volatility-based risk management factors"
+    },
+    "export": "Export",
+    "factorId": "Factor ID",
+    "factorImplementation": "Factor Implementation",
+    "factorsGenerated": "Factors Generated",
+    "factorsTested": "Factors Tested",
+    "ic": "IC",
+    "markets": {
+      "cn": "China A-Shares",
+      "crypto": "Cryptocurrency",
+      "us": "US Markets"
+    },
+    "metrics": {
+      "annualReturn": "Annual Return",
+      "informationCoefficient": "Information Coefficient",
+      "maxDrawdown": "Max Drawdown",
+      "sharpeRatio": "Sharpe Ratio",
+      "winRate": "Win Rate"
+    },
+    "mining": "Mining...",
+    "noFactors": "No factors discovered yet",
+    "noFactorsDescription": "Configure research objectives and start factor mining to automatically discover profitable trading signals",
+    "performanceMetrics": "Performance Metrics",
+    "placeholders": {
+      "apiKey": "sk-proj-...",
+      "taskDescription": "Describe the type of factors you want to discover..."
+    },
+    "progress": "Progress",
+    "researchObjective": "Research Objective",
+    "return": "Return",
+    "sharpe": "Sharpe",
+    "start": "Start",
+    "status": {
+      "starting": "Starting factor mining..."
+    },
+    "subtitle": "AI-driven profitable trading factor discovery",
+    "targetMarket": "Target Market",
+    "taskStatus": "Task Status",
+    "title": "Autonomous Factor Mining"
+  },
+  "status": {
+    "qlib": "QLIB",
+    "rdAgent": "RD-AGENT"
+  },
+  "subtitle": "Microsoft Qlib + RD-Agent • Autonomous Factor Mining & Model Library",
+  "title": "AI Quant Lab",
+  "views": {
+    "backtesting": "Backtesting",
+    "cfaQuant": "CFA Quant",
+    "factorDiscovery": "Factor Discovery",
+    "ffnAnalytics": "FFN Analytics",
+    "fortitudo": "Fortitudo",
+    "functime": "Functime",
+    "liveSignals": "Live Signals",
+    "modelLibrary": "Model Library",
+    "statsmodels": "Statsmodels"
+  }
+}

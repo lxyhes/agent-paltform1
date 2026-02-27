@@ -1,0 +1,80 @@
+{
+  "header": {
+    "title": "地缘政治冲突监控",
+    "subtitle": "全球安全情报系统",
+    "geo": "地理",
+    "events": "事件"
+  },
+  "filters": {
+    "title": "筛选",
+    "country": "国家/地区",
+    "countryPlaceholder": "国家...",
+    "city": "城市",
+    "cityPlaceholder": "城市...",
+    "citiesSelected": "个城市",
+    "category": "事件类别",
+    "categoryPlaceholder": "类别...",
+    "apply": "应用",
+    "clear": "清除",
+    "search": "搜索",
+    "clearAll": "清除所有城市"
+  },
+  "categories": {
+    "armed_conflict": "武装冲突",
+    "terrorism": "恐怖主义",
+    "protests": "抗议活动",
+    "civilian_violence": "平民暴力",
+    "riots": "骚乱",
+    "political_violence": "政治暴力",
+    "crisis": "危机",
+    "explosions": "爆炸",
+    "strategic": "战略事件",
+    "unknown": "未知"
+  },
+  "status": {
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "noData": "暂无数据",
+    "eventsLoaded": "事件已加载",
+    "events": "事件"
+  },
+  "infoPanel": {
+    "title": "信息面板",
+    "eventsLoaded": "已加载事件",
+    "onMap": "在地图上",
+    "topCategories": "主要类别",
+    "topCountries": "主要国家",
+    "eventCategories": "事件类别",
+    "eventDetails": "事件详情",
+    "keywords": "关键词",
+    "coords": "坐标",
+    "date": "日期",
+    "source": "来源",
+    "viewArticle": "查看文章",
+    "close": "关闭"
+  },
+  "map": {
+    "title": "地图",
+    "zoomIn": "放大",
+    "zoomOut": "缩小",
+    "reset": "重置视图"
+  },
+  "messages": {
+    "noApiKey": "无可用API密钥",
+    "noEventsFound": "未找到事件",
+    "tryFilters": "尝试使用筛选条件",
+    "apiError": "API错误",
+    "unknownError": "未知错误",
+    "dataFormatError": "数据格式错误。尝试按国家筛选（例如：乌克兰、叙利亚、以色列）",
+    "noEventsWithCoords": "未找到具有有效坐标的事件。尝试按国家筛选（例如：乌克兰、叙利亚、以色列）",
+    "noEventsTryFilters": "未找到事件。尝试使用筛选器。",
+    "apiErrorTryCountry": "API错误：尝试按国家筛选以避免数据问题"
+  },
+  "footer": {
+    "events": "事件",
+    "source": "来源",
+    "autoRefresh": "自动刷新",
+    "realTime": "实时全球情报"
+  }
+}

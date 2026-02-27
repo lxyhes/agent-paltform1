@@ -1,0 +1,167 @@
+{
+    "header": {
+        "title": "海事情报",
+        "subtitle": "贸易航线分析",
+        "classified": "机密",
+        "threat": "威胁等级",
+        "critical": "严重",
+        "high": "高",
+        "medium": "中",
+        "low": "低",
+        "globe3d": "3D 地球",
+        "map2d": "2D 地图",
+        "rotating": "旋转中",
+        "paused": "已暂停",
+        "active": "活跃"
+    },
+    "globalIntel": {
+        "title": "全球情报",
+        "loadVesselData": "加载船舶数据",
+        "vessels": {
+            "tracked": "追踪船舶",
+            "displayed": "已显示",
+            "routes": "航线",
+            "ports": "港口",
+            "aircraft": "飞机",
+            "satellites": "卫星",
+            "airports": "机场"
+        },
+        "tradeVolume": "贸易量 (10亿美元)"
+    },
+    "tradeCorridors": {
+        "title": "贸易走廊",
+        "active": "活跃",
+        "delayed": "延误",
+        "value": "价值",
+        "volume": "运量"
+    },
+    "mapControls": {
+        "title": "地图控制",
+        "routes": "航线",
+        "vessels": "船舶",
+        "aircraft": "飞机",
+        "satellites": "卫星",
+        "clearAll": "清除全部"
+    },
+    "vesselSearch": {
+        "title": "船舶搜索",
+        "imoNumber": "IMO 编号",
+        "search": "搜索",
+        "addTarget": "添加目标",
+        "targetType": "目标类型",
+        "ship": "船舶",
+        "trackedTargets": "追踪目标",
+        "placeholder": "例如: 8020604",
+        "searching": "搜索中...",
+        "track": "跟踪",
+        "imo": "IMO",
+        "quickAdd": "快速添加预设",
+        "type": "类型",
+        "noTargets": "无目标标记"
+    },
+    "systemStatus": {
+        "title": "系统状态",
+        "globeActive": "3D 地球仪: 活跃",
+        "satelliteImagery": "卫星图像: 在线",
+        "aisFeed": "AIS 数据流",
+        "vesselTracking": "轨道追踪: 13 颗卫星",
+        "airTraffic": "空中交通: 监控中",
+        "maritimeRoutes": "海上航线",
+        "classification": "机密: 仅限授权人员",
+        "terminal": "终端",
+        "satelliteLink": "卫星链接",
+        "dataLatency": "数据延迟",
+        "nominal": "正常"
+    },
+    "vessels": {
+        "type": "船舶",
+        "cargo": "货船",
+        "tanker": "油轮",
+        "container": "集装箱船",
+        "bulk": "散货船",
+        "passenger": "客轮",
+        "status": "状态",
+        "industry": "工业",
+        "bank": "银行",
+        "exchange": "交易所"
+    },
+    "tracking": {
+        "position": "位置",
+        "speed": "航速",
+        "heading": "航向",
+        "destination": "目的地",
+        "eta": "预计到达",
+        "lastUpdate": "最后更新",
+        "ships": "船舶"
+    },
+    "ports": {
+        "name": "港口名称",
+        "country": "国家",
+        "arrivals": "抵达",
+        "departures": "离港",
+        "congestion": "拥堵",
+        "waitTime": "等待时间"
+    },
+    "routes": {
+        "title": "航线详情",
+        "origin": "起点",
+        "destination": "终点",
+        "distance": "距离",
+        "transitTime": "航行时间",
+        "riskLevel": "风险等级",
+        "status": "状态",
+        "activeVessels": "活跃船舶",
+        "waypoints": "航点",
+        "corridors": "走廊"
+    },
+    "status": {
+        "anchored": "锚泊",
+        "underway": "航行中",
+        "moored": "靠泊",
+        "atPort": "在港",
+        "drifting": "漂泊"
+    },
+    "metrics": {
+        "dwt": "载重吨",
+        "teu": "标准箱",
+        "draft": "吃水",
+        "length": "船长",
+        "speed": "航速(节)"
+    },
+    "actions": {
+        "track": "跟踪船舶",
+        "setAlert": "设置提醒",
+        "export": "导出",
+        "filter": "筛选",
+        "refresh": "刷新"
+    },
+    "messages": {
+        "loading": "加载航运数据...",
+        "noVessels": "未找到船舶",
+        "updated": "更新时间"
+    },
+    "footer": {
+        "poweredBy": "Powered by Globe.GL 3D 可视化",
+        "clearance": "许可: 绝密 // SCI"
+    },
+    "ports": {
+        "mumbai": "孟买港",
+        "shanghai": "上海港",
+        "singapore": "新加坡港",
+        "hongkong": "香港港",
+        "rotterdam": "鹿特丹港",
+        "dubai": "迪拜港",
+        "tokyo": "东京",
+        "newyork": "纽约",
+        "sydney": "悉尼",
+        "klang": "巴生港",
+        "capetown": "开普敦",
+        "chennai": "金奈",
+        "kolkata": "加尔各答",
+        "cochin": "科钦",
+        "london": "伦敦",
+        "delhi": "德里",
+        "bangalore": "班加罗尔",
+        "frankfurt": "法兰克福"
+    }
+}

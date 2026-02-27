@@ -1,0 +1,8 @@
+{
+  "title": "DBNOMICS TERMINAL",
+  "toolbar": {
+    "fetch": "FETCH",
+    "refresh": "REFRESH",
+    "export": "EXPORT"
+  }
+}

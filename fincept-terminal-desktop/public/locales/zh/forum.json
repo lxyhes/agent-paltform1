@@ -1,0 +1,59 @@
+{
+  "cancel": "取消",
+  "category": "分类",
+  "catFeedback": "反馈",
+  "catGeneral": "一般讨论",
+  "catMarket": "市场分析",
+  "catNews": "新闻与事件",
+  "catQuestions": "问题",
+  "catTechnical": "技术分析",
+  "catTrading": "交易策略",
+  "content": "内容",
+  "contentPlaceholder": "输入帖子内容（最少10个字符）...",
+  "createNewPost": "创建新帖子",
+  "createPostBtn": "创建帖子",
+  "globalForum": "全球论坛",
+  "header": {
+    "trending": "热门"
+  },
+  "min10": "最少10个",
+  "newPost": "新帖子",
+  "online": "在线",
+  "postDetail": {
+    "addComment": "添加评论",
+    "comments": "评论",
+    "noComments": "暂无评论 - 成为第一个评论者！",
+    "postComment": "发表评论",
+    "title": "帖子详情",
+    "verified": "已认证",
+    "writeComment": "写下您的评论..."
+  },
+  "posts": "帖子",
+  "postTitlePlaceholder": "输入帖子标题（最少5个字符）...",
+  "profileModal": {
+    "bio": "简介",
+    "comments": "评论",
+    "editProfile": "编辑资料",
+    "memberSince": "注册时间",
+    "noBio": "暂无简介",
+    "noSignature": "暂无签名",
+    "posts": "帖子",
+    "reputation": "声望",
+    "signature": "签名",
+    "title": "用户资料"
+  },
+  "search": "搜索",
+  "searchModal": {
+    "enterQuery": "输入搜索词开始",
+    "foundResults_other": "",
+    "noResults": "未找到结果",
+    "placeholder": "搜索帖子和评论...",
+    "searchBtn": "搜索",
+    "title": "搜索论坛"
+  },
+  "selectCategory": "选择分类",
+  "tags": "标签（逗号分隔）",
+  "tagsPlaceholder": "例如：股票、加密货币、分析",
+  "title": "FINCEPT 论坛",
+  "today": "今日"
+}

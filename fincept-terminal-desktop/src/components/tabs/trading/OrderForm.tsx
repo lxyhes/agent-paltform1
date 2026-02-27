@@ -1,0 +1,562 @@
+// File: src/components/tabs/trading/OrderForm.tsx
+// Fincept Terminal-styled order placement form
+
+import React, { useState } from 'react';
+import { useTranslation } from 'react-i18next';
+import { useBrokerContext } from '../../../contexts/BrokerContext';
+import type { OrderRequest, OrderType, OrderSide } from '../../../types/trading';
+
+interface OrderFormProps {
+  symbol: string;
+  currentPrice?: number;
+  onPlaceOrder: (order: OrderRequest) => Promise<void>;
+  isLoading?: boolean;
+}
+
+// Fincept Professional Color Palette
+const FINCEPT = {
+  ORANGE: '#FF8800',
+  WHITE: '#FFFFFF',
+  RED: '#FF3B3B',
+  GREEN: '#00D66F',
+  GRAY: '#787878',
+  DARK_BG: '#000000',
+  PANEL_BG: '#0F0F0F',
+  HEADER_BG: '#1A1A1A',
+  CYAN: '#00E5FF',
+  YELLOW: '#FFD700',
+  BORDER: '#2A2A2A',
+  HOVER: '#1F1F1F',
+  MUTED: '#4A4A4A'
+};
+
+export function OrderForm({ symbol, currentPrice, onPlaceOrder, isLoading }: OrderFormProps) {
+  const { t } = useTranslation('trading');
+  const { activeBrokerMetadata, tradingMode } = useBrokerContext();
+
+  const [side, setSide] = useState<OrderSide>('buy');
+  const [orderType, setOrderType] = useState<OrderType>('market');
+  const [quantity, setQuantity] = useState<string>('');
+  const [price, setPrice] = useState<string>('');
+  const [stopPrice, setStopPrice] = useState<string>('');
+  const [takeProfitPrice, setTakeProfitPrice] = useState<string>('');
+  const [stopLossPrice, setStopLossPrice] = useState<string>('');
+  const [enableAdvanced, setEnableAdvanced] = useState(false);
+  const [error, setError] = useState<string>('');
+
+  // Get supported order types from broker
+  const supportsMarket = activeBrokerMetadata?.tradingFeatures.marketOrders ?? true;
+  const supportsLimit = activeBrokerMetadata?.tradingFeatures.limitOrders ?? true;
+  const supportsStop = activeBrokerMetadata?.tradingFeatures.stopOrders ?? false;
+  const supportsStopLimit = activeBrokerMetadata?.tradingFeatures.stopLimitOrders ?? false;
+
+  const handleSubmit = async (e: React.FormEvent) => {
+    e.preventDefault();
+    setError('');
+
+    // Validation
+    if (!quantity || parseFloat(quantity) <= 0) {
+      setError(t('orderForm.validation.validQuantity'));
+      return;
+    }
+
+    if ((orderType === 'limit' || orderType === 'stop_limit') && (!price || parseFloat(price) <= 0)) {
+      setError(t('orderForm.validation.validLimitPrice'));
+      return;
+    }
+
+    if ((orderType === 'stop_market' || orderType === 'stop_limit') && (!stopPrice || parseFloat(stopPrice) <= 0)) {
+      setError(t('orderForm.validation.validStopPrice'));
+      return;
+    }
+
+    const order: OrderRequest = {
+      symbol,
+      side,
+      type: orderType,
+      quantity: parseFloat(quantity),
+      ...(price && { price: parseFloat(price) }),
+      ...(stopPrice && { stopPrice: parseFloat(stopPrice) })
+    };
+
+    try {
+      await onPlaceOrder(order);
+
+      // Reset form on success
+      setQuantity('');
+      setPrice('');
+      setStopPrice('');
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to place order');
+    }
+  };
+
+  const estimatedCost = currentPrice && quantity
+    ? (parseFloat(quantity) * (parseFloat(price) || currentPrice)).toFixed(2)
+    : '0.00';
+
+  return (
+    <div style={{
+      fontFamily: '"IBM Plex Mono", "Consolas", monospace',
+      fontSize: '11px'
+    }}>
+      <form onSubmit={handleSubmit}>
+        {/* Buy/Sell Toggle */}
+        <div style={{ display: 'flex', gap: '6px', marginBottom: '12px' }}>
+          <button
+            type="button"
+            onClick={() => setSide('buy')}
+            style={{
+              flex: 1,
+              padding: '8px',
+              backgroundColor: side === 'buy' ? FINCEPT.GREEN : FINCEPT.HEADER_BG,
+              border: `1px solid ${side === 'buy' ? FINCEPT.GREEN : FINCEPT.BORDER}`,
+              color: side === 'buy' ? FINCEPT.DARK_BG : FINCEPT.GRAY,
+              cursor: 'pointer',
+              fontWeight: 700,
+              fontSize: '10px',
+              letterSpacing: '0.5px',
+              transition: 'all 0.2s'
+            }}
+            onMouseEnter={(e) => {
+              if (side !== 'buy') {
+                e.currentTarget.style.backgroundColor = FINCEPT.HOVER;
+              }
+            }}
+            onMouseLeave={(e) => {
+              if (side !== 'buy') {
+                e.currentTarget.style.backgroundColor = FINCEPT.HEADER_BG;
+              }
+            }}
+          >
+            {t('orderForm.buy').toUpperCase()}
+          </button>
+          <button
+            type="button"
+            onClick={() => setSide('sell')}
+            style={{
+              flex: 1,
+              padding: '8px',
+              backgroundColor: side === 'sell' ? FINCEPT.RED : FINCEPT.HEADER_BG,
+              border: `1px solid ${side === 'sell' ? FINCEPT.RED : FINCEPT.BORDER}`,
+              color: side === 'sell' ? FINCEPT.WHITE : FINCEPT.GRAY,
+              cursor: 'pointer',
+              fontWeight: 700,
+              fontSize: '10px',
+              letterSpacing: '0.5px',
+              transition: 'all 0.2s'
+            }}
+            onMouseEnter={(e) => {
+              if (side !== 'sell') {
+                e.currentTarget.style.backgroundColor = FINCEPT.HOVER;
+              }
+            }}
+            onMouseLeave={(e) => {
+              if (side !== 'sell') {
+                e.currentTarget.style.backgroundColor = FINCEPT.HEADER_BG;
+              }
+            }}
+          >
+            {t('orderForm.sell').toUpperCase()}
+          </button>
+        </div>
+
+        {/* Order Type */}
+        <div style={{ marginBottom: '12px' }}>
+          <label style={{
+            display: 'block',
+            color: FINCEPT.GRAY,
+            fontSize: '9px',
+            marginBottom: '4px',
+            fontWeight: 600,
+            letterSpacing: '0.5px'
+          }}>
+            {t('orderForm.orderType').toUpperCase()}
+          </label>
+          <select
+            value={orderType}
+            onChange={(e) => setOrderType(e.target.value as OrderType)}
+            style={{
+              width: '100%',
+              padding: '6px 8px',
+              backgroundColor: FINCEPT.HEADER_BG,
+              color: FINCEPT.WHITE,
+              border: `1px solid ${FINCEPT.BORDER}`,
+              fontSize: '10px',
+              fontWeight: 600,
+              outline: 'none',
+              cursor: 'pointer'
+            }}
+          >
+            {supportsMarket && <option value="market">{t('orderForm.market').toUpperCase()}</option>}
+            {supportsLimit && <option value="limit">{t('orderForm.limit').toUpperCase()}</option>}
+            {supportsStop && <option value="stop_market">{t('orderForm.stopMarket').toUpperCase()}</option>}
+            {supportsStopLimit && <option value="stop_limit">{t('orderForm.stopLimit').toUpperCase()}</option>}
+          </select>
+        </div>
+
+        {/* Quantity */}
+        <div style={{ marginBottom: '12px' }}>
+          <label style={{
+            display: 'block',
+            color: FINCEPT.GRAY,
+            fontSize: '9px',
+            marginBottom: '4px',
+            fontWeight: 600,
+            letterSpacing: '0.5px'
+          }}>
+            {t('orderForm.quantity').toUpperCase()}
+          </label>
+          <input
+            type="number"
+            step="0.0001"
+            value={quantity}
+            onChange={(e) => setQuantity(e.target.value)}
+            placeholder="0.0000"
+            style={{
+              width: '100%',
+              padding: '6px 8px',
+              backgroundColor: FINCEPT.HEADER_BG,
+              color: FINCEPT.YELLOW,
+              border: `1px solid ${FINCEPT.BORDER}`,
+              fontSize: '11px',
+              fontWeight: 600,
+              outline: 'none',
+              fontFamily: 'monospace'
+            }}
+            onFocus={(e) => e.currentTarget.style.borderColor = FINCEPT.ORANGE}
+            onBlur={(e) => e.currentTarget.style.borderColor = FINCEPT.BORDER}
+          />
+        </div>
+
+        {/* Limit Price (for limit and stop_limit) */}
+        {(orderType === 'limit' || orderType === 'stop_limit') && (
+          <div style={{ marginBottom: '12px' }}>
+            <label style={{
+              display: 'block',
+              color: FINCEPT.GRAY,
+              fontSize: '9px',
+              marginBottom: '4px',
+              fontWeight: 600,
+              letterSpacing: '0.5px'
+            }}>
+              {t('orderForm.limitPrice').toUpperCase()}
+            </label>
+            <input
+              type="number"
+              step="0.01"
+              value={price}
+              onChange={(e) => setPrice(e.target.value)}
+              placeholder={currentPrice?.toFixed(2) || '0.00'}
+              style={{
+                width: '100%',
+                padding: '6px 8px',
+                backgroundColor: FINCEPT.HEADER_BG,
+                color: FINCEPT.CYAN,
+                border: `1px solid ${FINCEPT.BORDER}`,
+                fontSize: '11px',
+                fontWeight: 600,
+                outline: 'none',
+                fontFamily: 'monospace'
+              }}
+              onFocus={(e) => e.currentTarget.style.borderColor = FINCEPT.ORANGE}
+              onBlur={(e) => e.currentTarget.style.borderColor = FINCEPT.BORDER}
+            />
+          </div>
+        )}
+
+        {/* Stop Price (for stop_market and stop_limit) */}
+        {(orderType === 'stop_market' || orderType === 'stop_limit') && (
+          <div style={{ marginBottom: '12px' }}>
+            <label style={{
+              display: 'block',
+              color: FINCEPT.GRAY,
+              fontSize: '9px',
+              marginBottom: '4px',
+              fontWeight: 600,
+              letterSpacing: '0.5px'
+            }}>
+              {t('orderForm.stopPrice').toUpperCase()}
+            </label>
+            <input
+              type="number"
+              step="0.01"
+              value={stopPrice}
+              onChange={(e) => setStopPrice(e.target.value)}
+              placeholder={currentPrice?.toFixed(2) || '0.00'}
+              style={{
+                width: '100%',
+                padding: '6px 8px',
+                backgroundColor: FINCEPT.HEADER_BG,
+                color: FINCEPT.CYAN,
+                border: `1px solid ${FINCEPT.BORDER}`,
+                fontSize: '11px',
+                fontWeight: 600,
+                outline: 'none',
+                fontFamily: 'monospace'
+              }}
+              onFocus={(e) => e.currentTarget.style.borderColor = FINCEPT.ORANGE}
+              onBlur={(e) => e.currentTarget.style.borderColor = FINCEPT.BORDER}
+            />
+          </div>
+        )}
+
+        {/* Advanced Settings Toggle */}
+        <button
+          type="button"
+          onClick={() => setEnableAdvanced(!enableAdvanced)}
+          style={{
+            marginBottom: '12px',
+            color: FINCEPT.ORANGE,
+            backgroundColor: 'transparent',
+            border: 'none',
+            cursor: 'pointer',
+            fontSize: '9px',
+            fontWeight: 600,
+            letterSpacing: '0.5px',
+            transition: 'all 0.2s'
+          }}
+          onMouseEnter={(e) => e.currentTarget.style.color = FINCEPT.YELLOW}
+          onMouseLeave={(e) => e.currentTarget.style.color = FINCEPT.ORANGE}
+        >
+          {enableAdvanced ? '▼' : '▶'} {t('orderForm.advanced').toUpperCase()}
+        </button>
+
+        {/* Advanced Settings: Stop Loss & Take Profit */}
+        {enableAdvanced && (
+          <div style={{
+            marginBottom: '12px',
+            padding: '10px',
+            backgroundColor: FINCEPT.PANEL_BG,
+            border: `1px solid ${FINCEPT.BORDER}`
+          }}>
+            <div style={{ marginBottom: '10px' }}>
+              <label style={{
+                display: 'block',
+                color: FINCEPT.GREEN,
+                fontSize: '9px',
+                marginBottom: '4px',
+                fontWeight: 600,
+                letterSpacing: '0.5px'
+              }}>
+                {t('orderForm.takeProfit').toUpperCase()}
+              </label>
+              <input
+                type="number"
+                step="0.01"
+                value={takeProfitPrice}
+                onChange={(e) => setTakeProfitPrice(e.target.value)}
+                placeholder={t('orderForm.optional')}
+                style={{
+                  width: '100%',
+                  padding: '6px 8px',
+                  backgroundColor: FINCEPT.HEADER_BG,
+                  color: FINCEPT.GREEN,
+                  border: `1px solid ${FINCEPT.BORDER}`,
+                  fontSize: '10px',
+                  fontWeight: 600,
+                  outline: 'none',
+                  fontFamily: 'monospace'
+                }}
+                onFocus={(e) => e.currentTarget.style.borderColor = FINCEPT.GREEN}
+                onBlur={(e) => e.currentTarget.style.borderColor = FINCEPT.BORDER}
+              />
+            </div>
+
+            <div>
+              <label style={{
+                display: 'block',
+                color: FINCEPT.RED,
+                fontSize: '9px',
+                marginBottom: '4px',
+                fontWeight: 600,
+                letterSpacing: '0.5px'
+              }}>
+                {t('orderForm.stopLoss').toUpperCase()}
+              </label>
+              <input
+                type="number"
+                step="0.01"
+                value={stopLossPrice}
+                onChange={(e) => setStopLossPrice(e.target.value)}
+                placeholder={t('orderForm.optional')}
+                style={{
+                  width: '100%',
+                  padding: '6px 8px',
+                  backgroundColor: FINCEPT.HEADER_BG,
+                  color: FINCEPT.RED,
+                  border: `1px solid ${FINCEPT.BORDER}`,
+                  fontSize: '10px',
+                  fontWeight: 600,
+                  outline: 'none',
+                  fontFamily: 'monospace'
+                }}
+                onFocus={(e) => e.currentTarget.style.borderColor = FINCEPT.RED}
+                onBlur={(e) => e.currentTarget.style.borderColor = FINCEPT.BORDER}
+              />
+            </div>
+
+            {currentPrice && (takeProfitPrice || stopLossPrice) && (
+              <div style={{
+                marginTop: '8px',
+                paddingTop: '8px',
+                borderTop: `1px solid ${FINCEPT.BORDER}`,
+                fontSize: '9px'
+              }}>
+                {takeProfitPrice && (
+                  <div style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    color: FINCEPT.GREEN,
+                    marginBottom: '4px'
+                  }}>
+                    <span>{t('orderForm.tpRR')}:</span>
+                    <span style={{ fontWeight: 700 }}>
+                      {((Math.abs(parseFloat(takeProfitPrice) - currentPrice) / currentPrice) * 100).toFixed(2)}%
+                    </span>
+                  </div>
+                )}
+                {stopLossPrice && (
+                  <div style={{
+                    display: 'flex',
+                    justifyContent: 'space-between',
+                    color: FINCEPT.RED
+                  }}>
+                    <span>{t('orderForm.slRisk')}:</span>
+                    <span style={{ fontWeight: 700 }}>
+                      {((Math.abs(currentPrice - parseFloat(stopLossPrice)) / currentPrice) * 100).toFixed(2)}%
+                    </span>
+                  </div>
+                )}
+              </div>
+            )}
+          </div>
+        )}
+
+        {/* Estimated Cost */}
+        {currentPrice && (
+          <div style={{
+            display: 'flex',
+            justifyContent: 'space-between',
+            marginBottom: '12px',
+            padding: '8px',
+            backgroundColor: FINCEPT.HEADER_BG,
+            border: `1px solid ${FINCEPT.BORDER}`,
+            fontSize: '9px'
+          }}>
+            <span style={{ color: FINCEPT.GRAY, fontWeight: 600 }}>
+              {side === 'buy' ? t('orderForm.estCost') : t('orderForm.estProceeds')}:
+            </span>
+            <span style={{
+              color: FINCEPT.YELLOW,
+              fontWeight: 700,
+              fontFamily: 'monospace',
+              fontSize: '10px'
+            }}>
+              ${estimatedCost}
+            </span>
+          </div>
+        )}
+
+        {/* Error Message */}
+        {error && (
+          <div style={{
+            marginBottom: '12px',
+            padding: '8px',
+            backgroundColor: `${FINCEPT.RED}20`,
+            border: `1px solid ${FINCEPT.RED}`,
+            color: FINCEPT.RED,
+            fontSize: '9px',
+            fontWeight: 600
+          }}>
+            [WARN] {error}
+          </div>
+        )}
+
+        {/* Trading Mode Warning */}
+        {tradingMode === 'live' && (
+          <div style={{
+            marginBottom: '12px',
+            padding: '8px',
+            backgroundColor: `${FINCEPT.RED}20`,
+            border: `2px solid ${FINCEPT.RED}`,
+            color: FINCEPT.RED,
+            fontSize: '9px',
+            fontWeight: 700,
+            textAlign: 'center',
+            letterSpacing: '0.5px'
+          }}>
+            {t('orderForm.liveTradingWarning')}
+          </div>
+        )}
+
+        {/* Submit Button */}
+        <button
+          type="submit"
+          disabled={isLoading}
+          style={{
+            width: '100%',
+            padding: '10px',
+            backgroundColor: tradingMode === 'live'
+              ? FINCEPT.RED
+              : side === 'buy'
+              ? FINCEPT.GREEN
+              : FINCEPT.RED,
+            border: tradingMode === 'live'
+              ? `2px solid ${FINCEPT.YELLOW}`
+              : `1px solid ${side === 'buy' ? FINCEPT.GREEN : FINCEPT.RED}`,
+            color: tradingMode === 'live' || side === 'sell' ? FINCEPT.WHITE : FINCEPT.DARK_BG,
+            cursor: isLoading ? 'not-allowed' : 'pointer',
+            fontWeight: 700,
+            fontSize: '11px',
+            letterSpacing: '1px',
+            transition: 'all 0.2s',
+            opacity: isLoading ? 0.6 : 1,
+            boxShadow: tradingMode === 'live' ? `0 0 10px ${FINCEPT.RED}40` : 'none'
+          }}
+          onMouseEnter={(e) => {
+            if (!isLoading) {
+              if (tradingMode === 'live') {
+                e.currentTarget.style.backgroundColor = '#FF1111';
+              } else if (side === 'buy') {
+                e.currentTarget.style.backgroundColor = '#00FF88';
+              } else {
+                e.currentTarget.style.backgroundColor = '#FF5555';
+              }
+            }
+          }}
+          onMouseLeave={(e) => {
+            if (!isLoading) {
+              if (tradingMode === 'live') {
+                e.currentTarget.style.backgroundColor = FINCEPT.RED;
+              } else if (side === 'buy') {
+                e.currentTarget.style.backgroundColor = FINCEPT.GREEN;
+              } else {
+                e.currentTarget.style.backgroundColor = FINCEPT.RED;
+              }
+            }
+          }}
+        >
+          {isLoading
+            ? t('orderForm.placingOrder').toUpperCase()
+            : tradingMode === 'live'
+            ? (side === 'buy' ? t('orderForm.liveBuy') : t('orderForm.liveSell')) + ` ${symbol}`
+            : `${side === 'buy' ? t('orderForm.buy') : t('orderForm.sell')} ${symbol}`}
+        </button>
+
+        {/* Paper Trading Info */}
+        {tradingMode === 'paper' && (
+          <div style={{
+            marginTop: '8px',
+            textAlign: 'center',
+            color: FINCEPT.GRAY,
+            fontSize: '8px',
+            fontStyle: 'italic'
+          }}>
+            {t('orderForm.paperTradingInfo')}
+          </div>
+        )}
+      </form>
+    </div>
+  );
+}

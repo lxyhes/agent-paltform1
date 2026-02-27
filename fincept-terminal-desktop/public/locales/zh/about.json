@@ -1,0 +1,43 @@
+{
+  "commercial": {
+    "custom": "可定制功能",
+    "noSharing": "无需共享源代码",
+    "required": "专有/SaaS用途需购买",
+    "support": "包含优先支持",
+    "title": "商业许可证"
+  },
+  "contact": {
+    "commercial": "商业合作",
+    "general": "一般咨询",
+    "legal": "法律事务",
+    "security": "安全问题",
+    "title": "联系我们"
+  },
+  "openSource": {
+    "license": "AGPL-3.0 许可证",
+    "network": "网络服务需公开披露",
+    "personal": "个人/教育用途免费",
+    "sharing": "分发时需共享源代码",
+    "title": "开源许可证"
+  },
+  "resources": {
+    "cla": "贡献者协议",
+    "commercial": "商业许可",
+    "license": "许可证",
+    "repository": "代码仓库",
+    "title": "资源",
+    "trademarks": "商标",
+    "website": "官方网站"
+  },
+  "subtitle": "应用信息与法律条款",
+  "title": "关于",
+  "trademarks": {
+    "description": "「Fincept Terminal」和「Fincept」是 Fincept Corporation 的商标。保留所有权利。",
+    "permission": "除 AGPL-3.0 归属声明外，使用需书面许可。",
+    "title": "商标"
+  },
+  "version": {
+    "subtitle": "专业金融智能平台",
+    "title": "版本信息"
+  }
+}

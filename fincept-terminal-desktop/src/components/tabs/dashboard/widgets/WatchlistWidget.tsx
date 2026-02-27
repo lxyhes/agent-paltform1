@@ -1,0 +1,117 @@
+import React, { useState, useEffect } from 'react';
+import { useTranslation } from 'react-i18next';
+import { BaseWidget } from './BaseWidget';
+import { watchlistService, WatchlistStockWithQuote } from '../../../../services/core/watchlistService';
+
+interface WatchlistWidgetProps {
+  id: string;
+  watchlistId?: string;
+  watchlistName?: string;
+  onRemove?: () => void;
+}
+
+export const WatchlistWidget: React.FC<WatchlistWidgetProps> = ({
+  id,
+  watchlistId,
+  watchlistName = 'Watchlist',
+  onRemove
+}) => {
+  const { t } = useTranslation('dashboard');
+  const [stocks, setStocks] = useState<WatchlistStockWithQuote[]>([]);
+  const [loading, setLoading] = useState(true);
+  const [error, setError] = useState<string | null>(null);
+
+  const loadStocks = async () => {
+    if (!watchlistId) {
+      setError(t('widgets.noWatchlistSelected'));
+      setLoading(false);
+      return;
+    }
+
+    setLoading(true);
+    setError(null);
+    try {
+      await watchlistService.initialize();
+      const data = await watchlistService.getWatchlistStocksWithQuotes(watchlistId);
+      setStocks(data);
+    } catch (err) {
+      setError(err instanceof Error ? err.message : 'Failed to load watchlist');
+    } finally {
+      setLoading(false);
+    }
+  };
+
+  useEffect(() => {
+    loadStocks();
+    const interval = setInterval(loadStocks, 10 * 60 * 1000); // Refresh every 10 minutes
+    return () => clearInterval(interval);
+  }, [watchlistId]);
+
+  const formatChange = (value: number) => value >= 0 ? `+${value.toFixed(2)}` : value.toFixed(2);
+  const formatPercent = (value: number) => value >= 0 ? `+${value.toFixed(2)}%` : `${value.toFixed(2)}%`;
+
+  return (
+    <BaseWidget
+      id={id}
+      title={`${t('widgets.watchlist')} - ${watchlistName}`}
+      onRemove={onRemove}
+      onRefresh={loadStocks}
+      isLoading={loading}
+      error={error}
+    >
+      <div style={{ padding: '4px' }}>
+        <div style={{
+          display: 'grid',
+          gridTemplateColumns: '2fr 1fr 1fr 1fr',
+          gap: '4px',
+          fontSize: 'var(--ft-font-size-tiny)',
+          fontWeight: 'bold',
+          color: 'var(--ft-color-text)',
+          borderBottom: '1px solid var(--ft-border-color)',
+          padding: '4px 0',
+          marginBottom: '4px'
+        }}>
+          <div>{t('widgets.symbol')}</div>
+          <div style={{ textAlign: 'right' }}>{t('widgets.price')}</div>
+          <div style={{ textAlign: 'right' }}>{t('widgets.change')}</div>
+          <div style={{ textAlign: 'right' }}>{t('widgets.percentChange')}</div>
+        </div>
+        {stocks.map((stock, index) => (
+          <div
+            key={index}
+            style={{
+              display: 'grid',
+              gridTemplateColumns: '2fr 1fr 1fr 1fr',
+              gap: '4px',
+              fontSize: 'var(--ft-font-size-tiny)',
+              padding: '2px 0',
+              borderBottom: '1px solid var(--ft-border-color)'
+            }}
+          >
+            <div style={{ color: 'var(--ft-color-accent)' }}>{stock.symbol}</div>
+            <div style={{ color: 'var(--ft-color-text)', textAlign: 'right' }}>
+              {stock.quote?.price?.toFixed(2) || '-'}
+            </div>
+            <div style={{
+              color: (stock.quote?.change || 0) >= 0 ? 'var(--ft-color-success)' : 'var(--ft-color-alert)',
+              textAlign: 'right'
+            }}>
+              {stock.quote ? formatChange(stock.quote.change) : '-'}
+            </div>
+            <div style={{
+              color: (stock.quote?.change_percent || 0) >= 0 ? 'var(--ft-color-success)' : 'var(--ft-color-alert)',
+              textAlign: 'right'
+            }}>
+              {stock.quote ? formatPercent(stock.quote.change_percent) : '-'}
+            </div>
+          </div>
+        ))}
+        {stocks.length === 0 && !loading && !error && (
+          <div style={{ color: 'var(--ft-color-text-muted)', fontSize: 'var(--ft-font-size-small)', textAlign: 'center', padding: '12px' }}>
+            {t('widgets.noStocksInWatchlist')}
+          </div>
+        )}
+      </div>
+    </BaseWidget>
+  );
+};

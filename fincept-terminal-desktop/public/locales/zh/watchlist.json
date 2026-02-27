@@ -1,0 +1,92 @@
+{
+  "buttons": {
+    "addStock": "添加股票",
+    "export": "导出",
+    "refresh": "刷新"
+  },
+  "detail": {
+    "dayHigh": "最高",
+    "dayLow": "最低",
+    "dayRange": "日区间",
+    "failedToLoad": "加载市场数据失败",
+    "notes": "备注",
+    "open": "开盘",
+    "prevClose": "昨收",
+    "selectStock": "选择股票查看详情",
+    "title": "股票详情",
+    "volume": "成交量"
+  },
+  "emptyState": {
+    "clickAdd": "点击添加股票开始",
+    "noStocks": "此列表暂无股票",
+    "selectWatchlist": "选择一个自选列表或创建新列表开始"
+  },
+  "footer": {
+    "connected": "已连接",
+    "loading": "加载中",
+    "offline": "离线",
+    "realtime": "实时追踪",
+    "unifiedCache": "统一缓存",
+    "version": "Fincept自选列表 v2.0"
+  },
+  "header": {
+    "live": "实时",
+    "offline": "离线",
+    "stale": "数据过期",
+    "title": "自选列表监控",
+    "updating": "更新中"
+  },
+  "list": {
+    "change": "涨跌",
+    "price": "价格",
+    "sortOptions": {
+      "change": "涨跌",
+      "price": "价格",
+      "ticker": "代码",
+      "volume": "成交量"
+    },
+    "symbols": "代码",
+    "volume": "成交量"
+  },
+  "messages": {
+    "addFailed": "添加股票失败",
+    "createFailed": "创建自选列表失败",
+    "deleteConfirm": "确定要删除此自选列表吗？此操作无法撤销。",
+    "deleteFailed": "删除自选列表失败",
+    "exportFailed": "导出CSV失败",
+    "removeConfirm": "确定要从自选列表中移除 {{symbol}} 吗？",
+    "removeFailed": "移除股票失败",
+    "symbolExists": "{{symbol}} 已在自选列表中",
+    "symbolRequired": "请输入股票代码"
+  },
+  "modal": {
+    "adding": "添加中...",
+    "addStockTitle": "添加股票到自选列表",
+    "cancel": "取消",
+    "color": "颜色",
+    "create": "创建",
+    "createTitle": "新建自选列表",
+    "creating": "创建中...",
+    "description": "描述",
+    "descriptionPlaceholder": "可选描述...",
+    "name": "列表名称",
+    "namePlaceholder": "我的自选列表",
+    "notes": "备注（可选）",
+    "notesPlaceholder": "添加关于此股票的备注...",
+    "symbol": "代码",
+    "symbolHint": "输入股票代码（如 AAPL, MSFT, GOOGL）",
+    "symbolPlaceholder": "AAPL"
+  },
+  "sidebar": {
+    "activeList": "当前列表",
+    "clickNew": "点击新建创建列表",
+    "groups": "自选分组",
+    "marketMovers": "市场异动",
+    "new": "新建",
+    "noWatchlists": "暂无自选列表",
+    "sort": "排序",
+    "stocks": "股票",
+    "symbols": "代码",
+    "volumeLeaders": "成交量榜"
+  }
+}

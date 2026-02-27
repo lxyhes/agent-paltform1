@@ -1,0 +1,126 @@
+{
+  "header": {
+    "title": "经济数据",
+    "subtitle": "全球经济指标数据库"
+  },
+  "dataSource": {
+    "title": "数据源",
+    "econdb": "EconDB",
+    "bis": "国际清算银行 (BIS)"
+  },
+  "view": {
+    "indicator": "指标",
+    "profile": "国家概况",
+    "countries": "国家对比"
+  },
+  "indicator": {
+    "title": "指标",
+    "select": "选择指标",
+    "gdp": "GDP (名义)",
+    "rgdp": "GDP (实际)",
+    "cpi": "CPI",
+    "ppi": "PPI",
+    "core": "核心CPI",
+    "urate": "失业率",
+    "emp": "就业水平",
+    "ip": "工业生产",
+    "reta": "零售销售",
+    "conf": "消费者信心",
+    "polir": "政策利率",
+    "y10yd": "10年期收益率",
+    "m3yd": "3个月期收益率",
+    "gdebt": "政府债务",
+    "ca": "经常账户",
+    "tb": "贸易差额",
+    "pop": "总人口"
+  },
+  "country": {
+    "title": "国家/地区",
+    "select": "选择国家",
+    "us": "美国",
+    "cn": "中国",
+    "jp": "日本",
+    "de": "德国",
+    "uk": "英国",
+    "fr": "法国",
+    "in": "印度",
+    "it": "意大利",
+    "br": "巴西",
+    "ca": "加拿大",
+    "kr": "韩国",
+    "ru": "俄罗斯",
+    "au": "澳大利亚",
+    "es": "西班牙",
+    "mx": "墨西哥",
+    "id": "印度尼西亚",
+    "nl": "荷兰",
+    "sa": "沙特阿拉伯",
+    "tr": "土耳其",
+    "ch": "瑞士"
+  },
+  "transform": {
+    "title": "转换",
+    "select": "选择转换方式",
+    "level": "原始值",
+    "toya": "同比 %",
+    "tpop": "环比 %",
+    "tusd": "美元",
+    "tpgp": "占GDP %"
+  },
+  "bis": {
+    "title": "BIS 数据类型",
+    "policyRates": "央行政策利率 (每日)",
+    "effectiveExchange": "实际汇率 (每月)",
+    "propertyPrices": "房地产价格 (每季)",
+    "totalCredit": "总信贷 (每季)",
+    "consumerPrices": "消费价格 (每月)",
+    "creditGap": "信贷缺口 (每季)",
+    "debtService": "债务偿还比率 (每季)",
+    "cbAssets": "央行资产 (每月)",
+    "interestRatesFX": "利率与外汇",
+    "propertyCredit": "房地产与信贷",
+    "otherIndicators": "其他指标",
+    "dataInfo": "BIS 数据信息",
+    "dateRangeHint": "限制日期范围以避免加载缓慢。建议：最多1-2年。"
+  },
+  "buttons": {
+    "fetch": "获取数据",
+    "loading": "加载中...",
+    "refresh": "刷新",
+    "export": "导出",
+    "csv": "CSV",
+    "json": "JSON"
+  },
+  "form": {
+    "startDate": "开始日期",
+    "endDate": "结束日期"
+  },
+  "status": {
+    "ready": "就绪",
+    "loading": "加载中...",
+    "error": "错误",
+    "success": "成功",
+    "fetching": "正在获取数据"
+  },
+  "table": {
+    "date": "日期",
+    "value": "数值",
+    "indicator": "指标",
+    "country": "国家",
+    "observations": "观测值",
+    "metadata": "元数据",
+    "transform": "转换"
+  },
+  "chart": {
+    "title": "图表",
+    "line": "折线图",
+    "bar": "柱状图",
+    "area": "面积图"
+  },
+  "messages": {
+    "fetchError": "获取数据失败",
+    "noData": "暂无数据",
+    "selectIndicator": "请选择指标",
+    "selectCountry": "请选择国家"
+  }
+}

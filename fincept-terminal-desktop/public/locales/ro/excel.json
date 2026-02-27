@@ -1,0 +1,11 @@
+{
+  "title": "Integrare Excel",
+  "toolbar": {
+    "save": "Salvează",
+    "import": "[RO] IMPORT",
+    "export": "[RO] EXPORT",
+    "snapshot": "[RO] SNAPSHOT",
+    "history": "[RO] HISTORY",
+    "revert": "[RO] REVERT"
+  }
+}

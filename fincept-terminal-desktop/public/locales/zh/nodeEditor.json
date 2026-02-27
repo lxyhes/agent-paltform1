@@ -1,0 +1,146 @@
+{
+  "title": "节点编辑器",
+  "tabName": "节点编辑器",
+  "tabs": {
+    "editor": "编辑器",
+    "workflows": "工作流"
+  },
+  "buttons": {
+    "addNode": "添加节点",
+    "templates": "模板",
+    "execute": "执行",
+    "executing": "执行中...",
+    "new": "新建",
+    "saveDraft": "保存草稿",
+    "save": "保存",
+    "import": "导入",
+    "export": "导出",
+    "clearAll": "清空全部",
+    "delete": "删除",
+    "close": "关闭"
+  },
+  "tooltips": {
+    "templates": "浏览预定义的工作流模板",
+    "newWorkflow": "开始新工作流",
+    "saveDraft": "快速保存当前草稿",
+    "save": "保存工作流到浏览器存储",
+    "import": "从文件导入工作流",
+    "export": "导出工作流到文件",
+    "clearAll": "清空所有节点和连接",
+    "deleteSelected": "删除选中的节点",
+    "expandPalette": "展开面板",
+    "collapsePalette": "收起面板"
+  },
+  "confirmations": {
+    "newWorkflow": "开始新工作流？当前工作将被清空，除非已保存。",
+    "clearAll": "确定要清空所有节点吗？此操作无法撤销。"
+  },
+  "instructions": {
+    "dragNodes": "拖动节点移动 | 从连接点拖动连接 | 选中后按 Delete 删除",
+    "selected": "已选中",
+    "nodes": "个节点",
+    "zoomPan": "滚动缩放 | 右键拖动平移"
+  },
+  "empty": {
+    "noNodes": "暂无节点",
+    "dragOrAdd": "从面板拖动节点或点击添加节点开始"
+  },
+  "palette": {
+    "title": "节点面板",
+    "search": "搜索节点...",
+    "nodesAvailable": "个节点可用",
+    "dragHint": "拖动节点到画布或点击添加",
+    "noNodesFound": "未找到节点",
+    "categories": {
+      "input": "输入",
+      "processing": "处理",
+      "ai": "AI",
+      "output": "输出",
+      "analytics": "分析",
+      "transform": "转换",
+      "controlflow": "控制流",
+      "finance": "金融",
+      "marketdata": "市场数据",
+      "safety": "安全",
+      "notifications": "通知",
+      "notification": "通知",
+      "mcp": "MCP",
+      "agents": "代理",
+      "trading": "交易",
+      "trigger": "触发器",
+      "aiagents": "AI代理",
+      "mcptools": "MCP工具",
+      "pythonagents": "Python代理",
+      "all": "全部"
+    }
+  },
+  "nodeTypes": {
+    "dataSource": "数据源",
+    "technicalIndicators": "技术指标",
+    "backtest": "回测",
+    "optimize": "优化",
+    "strategy": "策略",
+    "input": "输入",
+    "output": "输出",
+    "processing": "处理",
+    "ai": "AI",
+    "mcpTool": "MCP工具",
+    "pythonAgent": "Python代理"
+  },
+  "nodeLabels": {
+    "data-source": "数据源",
+    "technical-indicator": "技术指标",
+    "agent-mediator": "代理协调器",
+    "results-display": "结果显示",
+    "backtest": "回测",
+    "optimization": "优化"
+  },
+  "nodeDescriptions": {
+    "data-source": "连接数据库并获取数据",
+    "technical-indicator": "计算市场数据的技术指标",
+    "agent-mediator": "AI驱动的数据分析和决策",
+    "results-display": "格式化显示工作流结果",
+    "backtest": "运行交易策略回测",
+    "optimization": "使用网格/遗传算法优化策略参数"
+  },
+  "templates": {
+    "title": "工作流模板",
+    "templatesAvailable": "个模板可用",
+    "categories": {
+      "beginner": "入门",
+      "intermediate": "中级",
+      "advanced": "高级",
+      "all": "全部"
+    }
+  },
+  "properties": {
+    "title": "节点属性",
+    "name": "名称",
+    "type": "类型",
+    "status": "状态",
+    "parameters": "参数",
+    "inputs": "输入",
+    "outputs": "输出",
+    "description": "描述"
+  },
+  "status": {
+    "idle": "空闲",
+    "running": "运行中",
+    "completed": "已完成",
+    "error": "错误",
+    "pending": "等待中"
+  },
+  "messages": {
+    "workflowExecuted": "工作流执行成功",
+    "workflowExecutionFailed": "工作流执行失败",
+    "workflowSaved": "工作流已保存",
+    "workflowImported": "工作流已导入",
+    "workflowExported": "工作流已导出",
+    "nodeAdded": "节点已添加",
+    "nodeDeleted": "节点已删除",
+    "connectionCreated": "连接已创建",
+    "connectionDeleted": "连接已删除",
+    "invalidConnection": "无效连接",
+    "circularDependency": "检测到循环依赖"
+  }
+}

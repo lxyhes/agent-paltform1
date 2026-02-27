@@ -1,0 +1,82 @@
+{
+  "buttons": {
+    "help": "需要帮助？",
+    "chat": "聊天",
+    "terminal": "终端",
+    "logout": "退出登录",
+    "feedback": "反馈",
+    "contact": "联系我们",
+    "newsletter": "订阅通讯",
+    "close": "关闭",
+    "submit": "提交",
+    "sending": "发送中...",
+    "submitted": "已提交！",
+    "subscribe": "订阅"
+  },
+  "labels": {
+    "enterCommand": "输入命令...",
+    "viewPlans": "查看方案",
+    "guest": "访客",
+    "credits": "积分",
+    "freePlan": "免费方案",
+    "active": "活跃",
+    "remaining": "剩余",
+    "expired": "已过期",
+    "loading": "加载中...",
+    "unknownSession": "未知会话"
+  },
+  "status": {
+    "connected": "已连接",
+    "disconnected": "未连接"
+  },
+  "delete": "删除",
+  "refresh": "刷新",
+  "remove": "移除",
+  "settings": "设置",
+  "feedbackModal": {
+    "title": "发送反馈",
+    "rating": "评分",
+    "category": "类别",
+    "feedback": "反馈",
+    "categories": {
+      "general": "一般",
+      "featureRequest": "功能请求",
+      "bugReport": "错误报告",
+      "uiUx": "界面/体验",
+      "performance": "性能",
+      "data": "数据质量"
+    },
+    "placeholder": "告诉我们您的想法...",
+    "errors": {
+      "provideRatingAndFeedback": "请提供评分和反馈",
+      "pleaseLogin": "请登录后提交反馈"
+    }
+  },
+  "contactModal": {
+    "title": "联系我们",
+    "name": "姓名",
+    "email": "邮箱",
+    "subject": "主题",
+    "message": "消息",
+    "placeholders": {
+      "name": "您的姓名",
+      "email": "your@email.com",
+      "subject": "消息主题",
+      "message": "您的消息..."
+    },
+    "errors": {
+      "fillAllFields": "请填写所有必填字段"
+    },
+    "sendMessage": "发送消息"
+  },
+  "newsletterModal": {
+    "title": "订阅通讯",
+    "description": "订阅以获取最新功能、市场洞察和 Fincept 新闻。",
+    "emailAddress": "邮箱地址",
+    "placeholder": "your@email.com",
+    "errors": {
+      "enterEmail": "请输入您的邮箱"
+    },
+    "privacyNote": "您可以随时取消订阅。我们尊重您的隐私。"
+  }
+}

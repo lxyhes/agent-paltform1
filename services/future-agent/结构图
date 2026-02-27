@@ -1,0 +1,59 @@
+FutureAgent/
+├── config/                         # [配置中心] 系统参数与敏感信息
+│   ├── core.yaml                   # 核心配置文件 (API密钥, 路径, 阈值)
+│   ├── logging.py                  # 日志记录配置
+│   └── secrets.py                  # 敏感凭证 (不应上传到版本控制)
+├── data/                           # [数据存储] 本地数据库与报告
+│   ├── database/                   # JSON/CSV 数据文件存储
+│   └── ...
+├── logs/                           # [日志中心]
+│   └── trading_execution.log       # 交易与系统运行日志
+├── qihuo/                          # [核心后端] 业务逻辑与数据处理
+│   ├── __init__.py
+│   ├── analysis/                   # 综合分析引擎
+│   │   ├── technical_engine.py     # 技术分析指标计算核心
+│   │   ├── news_aggregator.py      # 新闻舆情聚合器
+│   │   └── fundamentals_aggregator.py # 基本面数据聚合器
+│   ├── config/                     # 后端专用配置
+│   │   ├── output_schema.json      # 输出数据格式定义
+│   │   └── inventory_series_map.csv # 库存数据映射表
+│   ├── data_providers/             # 数据源接口层 (AkShare/API适配)
+│   │   ├── unified_futures_provider.py # 统一期货行情接口
+│   │   ├── term_structure_provider.py  # 期限结构数据获取
+│   │   ├── positioning_provider.py     # 持仓龙虎榜数据获取
+│   │   ├── news_provider.py            # 新闻数据获取
+│   │   ├── inventory_provider.py       # 库存仓单数据获取
+│   │   ├── basis_provider.py           # 基差数据获取
+│   │   └── ...
+│   ├── features/                   # 特征计算层 (业务逻辑实现)
+│   │   ├── technical.py            # 技术面特征计算
+│   │   ├── term_structure.py       # 期限结构分析逻辑
+│   │   ├── positioning.py          # 持仓分析逻辑
+│   │   ├── news.py                 # 新闻情感分析逻辑
+│   │   ├── inventory.py            # 库存供需分析逻辑
+│   │   └── basis.py                # 基差分析逻辑
+│   ├── llm/                        # 大模型接口
+│   │   └── deepseek_client.py      # DeepSeek API 客户端
+│   └── scripts/                    # 维护与自动化脚本
+│       ├── run_daily.py            # 每日全量数据更新入口
+│       ├── run_news_llm.py         # 独立运行新闻分析
+│       ├── diagnose_data.py        # 数据完整性诊断工具
+│       └── build_*.py              # 历史数据初始化脚本
+├── src/                            # [核心前端] Streamlit 界面与 Agent 系统
+│   ├── agents/                     # AI 代理角色定义
+│   │   ├── 期货TradingAgents系统_专业完整版界面.py  # [主程序入口]
+│   │   ├── 期货TradingAgents系统_交易员.py          # 策略执行代理
+│   │   ├── 期货TradingAgents系统_风险管理团队.py    # 风控代理
+│   │   ├── 期货TradingAgents系统_研究经理.py        # 研究统筹代理
+│   │   ├── 期货TradingAgents系统_看涨研究员.py      # 多头辩方
+│   │   ├── 期货TradingAgents系统_看跌研究员.py      # 空头辩方
+│   │   └── ...
+│   └── ui/                         # UI 组件适配器
+│       ├── components/             # 各功能模块的前端展示组件
+│       │   ├── streamlit_enhanced_technical_adapter.py
+│       │   ├── streamlit_improved_positioning_adapter.py
+│       │   ├── streamlit_ultimate_term_structure_adapter.py
+│       │   └── ...
+├── main.py                         # (可选) 命令行启动入口
+├── requirements.txt                # 项目依赖库
+└── README.md                       # 项目说明文档

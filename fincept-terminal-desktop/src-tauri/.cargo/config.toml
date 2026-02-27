@@ -1,0 +1,40 @@
+[build]
+# 使用更多并行任务
+jobs = 8
+# sccache 缓存已禁用（未安装）
+# rustc-wrapper = "sccache"
+
+[profile.dev]
+# 开发模式优化 - 关闭优化以加快编译
+opt-level = 0
+debug = 0
+split-debuginfo = "off"
+incremental = true
+codegen-units = 512
+# 不使用 LTO 以加快链接
+lto = false
+# 使用更快但不那么激进的 panic 处理
+panic = "unwind"
+
+[profile.dev.package."*"]
+# 依赖项优化 - 只优化关键依赖
+opt-level = 0
+
+[profile.release]
+# 发布模式优化
+opt-level = 3
+lto = true
+codegen-units = 1
+incremental = false
+
+[target.x86_64-pc-windows-msvc]
+rustflags = [
+    "-C", "link-arg=-fuse-ld=lld",
+    "-C", "link-arg=/STACK:8388608",
+    # 并行前端编译
+    "-C", "prefer-dynamic",
+    "-A", "warnings"
+]
+
+[lints]
+warnings = "allow"

@@ -1,0 +1,8 @@
+{
+  "title": "Dane DBnomics",
+  "toolbar": {
+    "fetch": "[PL] FETCH",
+    "refresh": "[PL] REFRESH",
+    "export": "[PL] EXPORT"
+  }
+}

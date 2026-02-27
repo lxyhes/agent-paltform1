@@ -1,0 +1,11 @@
+{
+  "title": "এক্সেল ইন্টিগ্রেশন",
+  "toolbar": {
+    "save": "সংরক্ষণ",
+    "import": "[BN] IMPORT",
+    "export": "[BN] EXPORT",
+    "snapshot": "[BN] SNAPSHOT",
+    "history": "[BN] HISTORY",
+    "revert": "[BN] REVERT"
+  }
+}

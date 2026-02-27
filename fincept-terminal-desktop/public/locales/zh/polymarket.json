@@ -1,0 +1,75 @@
+{
+  "header": {
+    "title": "POLYMARKET 预测市场",
+    "subtitle": "实时预测市场 • 政治 • 体育 • 加密货币 • 时事",
+    "refresh": "刷新"
+  },
+  "tabs": {
+    "markets": "市场",
+    "events": "事件",
+    "sports": "体育"
+  },
+  "filters": {
+    "searchPlaceholder": "搜索市场...",
+    "allCategories": "所有类别",
+    "sortBy": {
+      "volume": "交易量",
+      "liquidity": "流动性",
+      "recent": "最新"
+    },
+    "showClosed": "显示已关闭"
+  },
+  "marketCard": {
+    "yes": "是",
+    "no": "否",
+    "volume": "交易量",
+    "liquidity": "流动性",
+    "live": "实时",
+    "closed": "已关闭"
+  },
+  "eventCard": {
+    "endDate": "结束日期",
+    "markets": "市场",
+    "volume": "交易量"
+  },
+  "marketDetails": {
+    "pricePerShare": "每股价格",
+    "volume": "交易量",
+    "liquidity": "流动性",
+    "endDate": "结束日期",
+    "spread": "价差",
+    "recentTrades": "最近交易",
+    "buy": "买入",
+    "sell": "卖出",
+    "shares": "股",
+    "tradeOnPolymarket": "在 POLYMARKET 交易",
+    "loadingChart": "加载价格图表...",
+    "close": "关闭"
+  },
+  "sports": {
+    "backToSports": "返回体育",
+    "marketsAvailable": "个市场可用",
+    "clickToView": "点击查看市场",
+    "loadingMarkets": "加载市场中...",
+    "noMarketsFound": "未找到该体育项目的市场"
+  },
+  "pagination": {
+    "previous": "上一页",
+    "next": "下一页",
+    "page": "页"
+  },
+  "status": {
+    "loading": "加载数据...",
+    "error": "错误",
+    "noMarketsFound": "未找到市场",
+    "noEventsFound": "未找到事件",
+    "noSportsFound": "未找到体育项目"
+  },
+  "messages": {
+    "failedToLoadInitialData": "加载初始数据失败",
+    "failedToLoadMarkets": "加载市场失败",
+    "failedToLoadEvents": "加载事件失败",
+    "failedToLoadSports": "加载体育项目失败",
+    "searchFailed": "搜索失败"
+  }
+}

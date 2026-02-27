@@ -1,0 +1,20 @@
+src-tauri/lean_projects/
+
+# 开发缓存目录 - 移出C盘避免空间不足
+.rust-target/
+.cargo-home/
+.bun-cache/
+.vite-cache/
+
+# 原有的忽略项
+node_modules/
+dist/
+*.log
+.DS_Store
+.env
+.env.local
+.vscode/
+.idea/
+*.swp
+*.swo
+*~

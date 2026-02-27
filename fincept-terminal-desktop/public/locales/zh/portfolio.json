@@ -1,0 +1,177 @@
+{
+  "actions": {
+    "buy": "买入",
+    "sell": "卖出"
+  },
+  "portfolios": {
+    "title": "投资组合",
+    "new": "新建",
+    "noPortfolios": "暂无投资组合",
+    "clickNew": "点击 新建 创建一个",
+    "noPortfolioSelected": "未选择投资组合",
+    "createToStart": "创建新投资组合以开始",
+    "selectFromLeft": "从左侧面板选择一个投资组合",
+    "loading": "正在加载投资组合数据..."
+  },
+  "summary": {
+    "title": "投资组合摘要",
+    "selectPortfolio": "选择一个投资组合",
+    "totalValue": "总价值"
+  },
+  "analytics": {
+    "title": "投资组合分析仪表板"
+  },
+  "history": {
+    "date": "日期",
+    "notes": "备注",
+    "noTransactions": "暂无交易记录",
+    "price": "价格",
+    "qty": "数量",
+    "symbol": "代码",
+    "title": "交易历史",
+    "total": "总计",
+    "type": "类型"
+  },
+  "messages": {
+    "addFailed": "添加资产失败",
+    "createFailed": "创建投资组合失败",
+    "sellFailed": "卖出资产失败"
+  },
+  "performance": {
+    "autoCreate": "组合快照将随您使用应用自动创建",
+    "change": "变动",
+    "changePercent": "变动率",
+    "costBasis": "成本基准",
+    "currentDataPoints": "",
+    "currentValue": "当前价值",
+    "dailyPerformance": "每日业绩数据",
+    "date": "日期",
+    "days": "天",
+    "fetching": "正在从数据库获取组合快照",
+    "loading": "正在加载业绩数据...",
+    "noData": "暂无业绩数据",
+    "periodGain": "期间盈亏",
+    "periodReturn": "期间收益",
+    "portfolioValue": "组合价值走势",
+    "startValue": "起始价值",
+    "tip": "提示：组合快照自动创建。随着您继续使用应用，将有更多历史数据可用。",
+    "title": "业绩图表",
+    "value": "价值",
+    "volatility": "波动率"
+  },
+  "positions": {
+    "avgPrice": "均价",
+    "costBasis": "成本",
+    "current": "现价",
+    "currentPositions": "当前持仓",
+    "dayChange": "日涨跌",
+    "mktValue": "市值",
+    "noPositions": "暂无持仓。点击买入添加您的第一个持仓。",
+    "pnl": "盈亏",
+    "qty": "数量",
+    "symbol": "代码",
+    "weight": "权重"
+  },
+  "risk": {
+    "annualized": "年化",
+    "betaNote": "贝塔计算使用组合收益作为市场代理，直到集成真实市场基准。",
+    "betaRatings": {
+      "aggressive": "激进型",
+      "defensive": "防御型",
+      "neutral": "中性"
+    },
+    "calculating": "正在根据历史数据计算组合风险",
+    "dataPoints": "当前数据点",
+    "descriptions": {
+      "beta": "市场相关系数",
+      "composite": "加权风险评估",
+      "maxDrawdown": "最大峰谷跌幅",
+      "sharpeRatio": "风险调整收益指标",
+      "var": "95%置信度下的预期损失",
+      "volatility": "年化标准差"
+    },
+    "disclaimer": "免责声明：风险指标根据组合快照历史计算。",
+    "downsideRiskMetrics": "下行风险指标",
+    "insufficientData": "历史数据不足：风险指标需要至少5天的组合快照才能进行准确计算。",
+    "lessVolatile": "波动较小",
+    "levels": {
+      "excellent": "优秀",
+      "fair": "一般",
+      "good": "良好",
+      "high": "高",
+      "low": "低",
+      "moderate": "适中",
+      "poor": "较差",
+      "veryHigh": "极高"
+    },
+    "limitedData": "（数据有限）",
+    "loading": "正在加载风险指标...",
+    "lowerVolatility": "较低波动率表示更稳定的收益",
+    "marketNeutral": "市场中性",
+    "maximumLoss": "峰值最大损失",
+    "metrics": {
+      "beta": "贝塔 (β)",
+      "compositeRisk": "综合风险评分",
+      "marketSensitivity": "市场敏感度",
+      "maxDrawdown": "最大回撤",
+      "overallRisk": "整体风险",
+      "sharpeRatio": "夏普比率",
+      "var95": "风险价值 (95%)",
+      "volatility": "波动率"
+    },
+    "metricsPreliminary": "显示的指标为初步结果。",
+    "moreDataNeeded": "需要更多数据点才能获得统计显著的结果。",
+    "moreVolatile": "波动较大",
+    "pastPerformance": "过往业绩不代表未来结果。在做出投资决策前请咨询财务顾问。",
+    "recommendations": {
+      "balancedBeta": "贝塔平衡：良好的市场相关性，既不过于激进也不过于防御",
+      "excellentSharpe": "夏普比率优秀：组合显示出强劲的风险调整业绩",
+      "highBeta": "高贝塔：组合比市场波动更大。考虑防御性资产",
+      "highVolatility": "高波动率：考虑添加债券或稳定资产以减少波动",
+      "largeDrawdown": "大幅回撤：检查止损策略和仓位规模",
+      "lowSharpe": "低夏普比率：考虑分散投资以改善风险调整收益",
+      "title": "风险管理建议"
+    },
+    "riskAdjustedReturns": "风险调整收益",
+    "title": "风险指标与分析",
+    "varDescription": "单日损失超过此值的概率为5%"
+  },
+  "sectors": {
+    "concentrationRisk": "集中度风险",
+    "diversification": "分散化",
+    "diversificationLevels": {
+      "good": "良好",
+      "moderate": "适中",
+      "poor": "较差"
+    },
+    "diversificationMetrics": "分散化指标",
+    "holdings": "持仓",
+    "largestSector": "最大板块",
+    "loading": "正在从 API 加载板块数据...",
+    "noData": "暂无板块数据。添加带有板块信息的持仓。",
+    "riskLevels": {
+      "high": "高",
+      "low": "低",
+      "medium": "中"
+    },
+    "sector": "板块",
+    "sectorBreakdown": "板块细分",
+    "sectors": "板块",
+    "title": "板块配置",
+    "totalSectors": "板块总数",
+    "value": "价值",
+    "weight": "权重"
+  },
+  "views": {
+    "activeMgmt": "主动管理",
+    "alerts": "提醒",
+    "analytics": "分析",
+    "history": "历史",
+    "optimization": "优化",
+    "performance": "业绩",
+    "positions": "持仓",
+    "reports": "报告",
+    "risk": "风险",
+    "sectors": "板块"
+  }
+}

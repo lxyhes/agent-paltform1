@@ -1,0 +1,29 @@
+{
+  "title": "CODE EDITOR",
+  "header": {
+    "packages": "PACKAGES"
+  },
+  "toolbar": {
+    "newFile": "NEW FILE",
+    "new": "NEW",
+    "open": "OPEN",
+    "save": "SAVE",
+    "run": "RUN CODE",
+    "running": "RUNNING...",
+    "runAll": "RUN ALL",
+    "history": "HISTORY"
+  },
+  "tabs": {
+    "notebook": "JUPYTER NOTEBOOK",
+    "finscript": "FINSCRIPT EDITOR"
+  },
+  "packages": {
+    "clickToLoad": "Click to load packages...",
+    "load": "LOAD PACKAGES"
+  },
+  "history": {
+    "title": "NOTEBOOK HISTORY",
+    "loading": "Loading history...",
+    "empty": "No notebook history yet"
+  }
+}

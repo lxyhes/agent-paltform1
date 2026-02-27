@@ -1,0 +1,349 @@
+{
+  "title": "回测引擎",
+  "header": "回测 - VECTORBT",
+  "provider": "数据提供商",
+  "subTabs": {
+    "backtest": "回测",
+    "optimize": "优化",
+    "data": "数据",
+    "indicators": "指标",
+    "signals": "信号",
+    "labels": "标签",
+    "splitters": "分割器",
+    "catalog": "目录",
+    "returns": "收益"
+  },
+  "common": {
+    "symbols": "代码",
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "capital": "初始资金",
+    "run": "运行",
+    "running": "运行中...",
+    "download": "下载",
+    "update": "更新",
+    "generate": "生成",
+    "analyze": "分析",
+    "optimize": "优化",
+    "split": "分割",
+    "add": "添加",
+    "calculate": "计算",
+    "catalog": "目录",
+    "sweep": "扫描",
+    "toSignals": "转信号",
+    "configureAndRun": "配置参数并运行操作",
+    "placeholder": {
+      "symbols": "SPY, AAPL",
+      "benchmark": "SPY"
+    }
+  },
+  "errors": {
+    "loadProviders": "加载回测提供商失败",
+    "noProvider": "未选择提供商",
+    "noSymbol": "请至少添加一个代码",
+    "providerNotFound": "未找到提供商"
+  },
+  "backtestTab": {
+    "strategy": "策略",
+    "positionSizing": "仓位大小",
+    "sizeValue": "大小值",
+    "commission": "手续费",
+    "slippage": "滑点",
+    "leverage": "杠杆",
+    "stopLoss": "止损",
+    "takeProfit": "止盈",
+    "trailStop": "移动止损",
+    "benchmark": "基准",
+    "short": "做空",
+    "vsRandom": "对比随机",
+    "runBacktest": "运行回测"
+  },
+  "optimizeTab": {
+    "method": "方法",
+    "objective": "目标",
+    "maxIter": "最大迭代",
+    "parameterRanges": "参数范围",
+    "walkForward": "前向验证",
+    "nSplits": "分割数",
+    "trainRatio": "训练比例",
+    "methods": {
+      "grid": "网格搜索",
+      "random": "随机搜索"
+    },
+    "objectives": {
+      "sharpe": "夏普比率",
+      "sortino": "索提诺比率",
+      "return": "收益率",
+      "calmar": "卡尔马比率",
+      "profit_factor": "盈亏比",
+      "sqn": "SQN"
+    },
+    "fields": {
+      "min": "最小值",
+      "max": "最大值",
+      "step": "步长"
+    }
+  },
+  "dataTab": {
+    "dataSource": "数据源",
+    "timeframe": "时间周期",
+    "alignIndex": "对齐索引",
+    "timezone": "时区",
+    "sources": {
+      "yfinance": "雅虎财经",
+      "binance": "币安",
+      "ccxt": "CCXT (多交易所)",
+      "alpaca": "Alpaca",
+      "gbm": "合成数据 (GBM)"
+    },
+    "timeframes": {
+      "1m": "1分钟",
+      "5m": "5分钟",
+      "15m": "15分钟",
+      "1h": "1小时",
+      "4h": "4小时",
+      "1d": "日线",
+      "1w": "周线"
+    },
+    "timezones": {
+      "none": "无",
+      "UTC": "UTC",
+      "US/Eastern": "美国东部",
+      "Europe/London": "欧洲伦敦",
+      "Asia/Tokyo": "亚洲东京"
+    }
+  },
+  "indicatorsTab": {
+    "mode": "模式",
+    "indicator": "指标",
+    "modes": {
+      "calculate": "计算指标",
+      "crossover_signals": "交叉信号",
+      "threshold_signals": "阈值信号",
+      "breakout_signals": "突破信号",
+      "mean_reversion_signals": "均值回归信号",
+      "signal_filter": "信号过滤器",
+      "param_sweep": "参数扫描"
+    },
+    "paramRangesForSweep": "扫描参数范围"
+  },
+  "signalsTab": {
+    "generator": "生成器",
+    "clean": "清理 (移除重叠)",
+    "generators": {
+      "RAND": "随机入场",
+      "RANDX": "随机入场/出场",
+      "RANDNX": "随机入场/出场 (持有期)",
+      "RPROB": "概率入场",
+      "RPROBX": "概率入场/出场",
+      "RPROBCX": "概率入场/出场 (冷却期)",
+      "RPROBNX": "概率入场/出场 (N次)",
+      "STX": "止损/止盈出场",
+      "STCX": "止损/止盈/移动止损出场",
+      "OHLCSTX": "OHLC 止损/止盈",
+      "OHLCSTCX": "OHLC 止损/止盈/移动止损"
+    }
+  },
+  "labelsTab": {
+    "labelType": "标签类型",
+    "labelsToSignalsConfig": "标签转信号配置",
+    "entryLabel": "入场标签",
+    "exitLabel": "出场标签",
+    "types": {
+      "FIXLB": "固定周期",
+      "MEANLB": "均值回归",
+      "LEXLB": "局部极值",
+      "TRENDLB": "趋势",
+      "BOLB": "布林带标签"
+    }
+  },
+  "splittersTab": {
+    "splitter": "分割器",
+    "dateRanges": "日期范围",
+    "trainStart": "训练开始",
+    "trainEnd": "训练结束",
+    "testStart": "测试开始",
+    "testEnd": "测试结束",
+    "types": {
+      "RollingSplitter": "滚动窗口",
+      "ExpandingSplitter": "扩展窗口",
+      "PurgedKFoldSplitter": "清洗K折",
+      "RangeSplitter": "自定义范围"
+    }
+  },
+  "catalogTab": {
+    "getStrategyCatalog": "获取策略目录",
+    "getIndicatorCatalog": "获取指标目录"
+  },
+  "returnsTab": {
+    "analysisType": "分析类型",
+    "benchmark": "基准",
+    "rollingMetric": "滚动指标",
+    "types": {
+      "returns_stats": "收益统计",
+      "drawdowns": "回撤分析",
+      "ranges": "区间分析",
+      "rolling": "滚动指标"
+    },
+    "rollingMetrics": {
+      "total": "滚动总收益",
+      "annualized": "滚动年化收益",
+      "volatility": "滚动波动率",
+      "sharpe": "滚动夏普比率",
+      "sortino": "滚动索提诺比率",
+      "calmar": "滚动卡尔马比率",
+      "omega": "滚动欧米伽比率",
+      "info_ratio": "滚动信息比率",
+      "downside_risk": "滚动下行风险"
+    }
+  },
+  "strategies": {
+    "sma_crossover": "SMA交叉",
+    "ema_crossover": "EMA交叉",
+    "rsi": "RSI",
+    "macd": "MACD",
+    "bollinger_bands": "布林带",
+    "mean_reversion": "均值回归",
+    "momentum": "动量",
+    "breakout": "突破",
+    "stochastic": "随机指标",
+    "adx_trend": "ADX趋势",
+    "keltner_breakout": "肯特纳突破",
+    "triple_ma": "三重均线",
+    "dual_momentum": "双动量",
+    "volatility_breakout": "波动率突破",
+    "rsi_macd": "RSI+MACD",
+    "macd_adx": "MACD+ADX",
+    "bollinger_rsi": "布林带+RSI",
+    "williams_r": "威廉姆斯%R",
+    "cci": "CCI",
+    "obv_trend": "OBV趋势",
+    "custom": "自定义"
+  },
+  "strategyParams": {
+    "fastPeriod": "快速周期",
+    "slowPeriod": "慢速周期",
+    "period": "周期",
+    "oversold": "超卖",
+    "overbought": "超买",
+    "signalPeriod": "信号周期",
+    "stdDev": "标准差",
+    "zThreshold": "Z阈值",
+    "lookback": "回看期",
+    "threshold": "阈值",
+    "atrMult": "ATR倍数",
+    "kPeriod": "%K周期",
+    "dPeriod": "%D周期",
+    "emaPeriod": "EMA周期",
+    "atrPeriod": "ATR周期",
+    "midPeriod": "中期周期",
+    "absThreshold": "绝对阈值",
+    "rsiPeriod": "RSI周期",
+    "adxThreshold": "ADX阈值",
+    "bbPeriod": "布林带周期",
+    "maPeriod": "MA周期",
+    "priceMaPeriod": "价格MA周期"
+  },
+  "indicators": {
+    "categories": {
+      "Trend": "趋势",
+      "Momentum": "动量",
+      "Volatility": "波动率",
+      "Volume": "成交量",
+      "Trend Strength": "趋势强度"
+    },
+    "ma": "移动平均线 (SMA)",
+    "ema": "EMA",
+    "bbands": "布林带",
+    "keltner": "肯特纳通道",
+    "donchian": "唐奇安通道",
+    "rsi": "RSI",
+    "macd": "MACD",
+    "stoch": "随机指标",
+    "momentum": "动量",
+    "williams_r": "威廉姆斯%R",
+    "cci": "CCI",
+    "atr": "ATR",
+    "mstd": "移动标准差",
+    "zscore": "Z分数",
+    "obv": "能量潮",
+    "vwap": "VWAP",
+    "adx": "ADX"
+  },
+  "indicatorParams": {
+    "period": "周期",
+    "alpha": "标准差",
+    "ema_period": "EMA周期",
+    "atr_period": "ATR周期",
+    "multiplier": "倍数",
+    "fast_period": "快速",
+    "slow_period": "慢速",
+    "signal_period": "信号",
+    "k_period": "%K",
+    "d_period": "%D",
+    "lookback": "回看期",
+    "fast_indicator": "快速指标",
+    "fast_period_ind": "快速周期",
+    "slow_indicator": "慢速指标",
+    "slow_period_ind": "慢速周期",
+    "lower": "下限阈值",
+    "upper": "上限阈值",
+    "channel": "通道",
+    "z_entry": "Z入场",
+    "z_exit": "Z出场",
+    "base_indicator": "基础指标",
+    "base_period": "基础周期",
+    "filter_indicator": "过滤指标",
+    "filter_period": "过滤周期",
+    "filter_threshold": "过滤阈值",
+    "filter_type": "过滤类型"
+  },
+  "dataSourceParams": {
+    "limit": "限制",
+    "exchange_id": "交易所",
+    "api_key": "API密钥",
+    "api_secret": "API密钥",
+    "s0": "起始价格",
+    "mu": "漂移率",
+    "sigma": "波动率",
+    "seed": "随机种子"
+  },
+  "signalParams": {
+    "n": "数量",
+    "seed": "随机种子",
+    "min_hold": "最小持有期",
+    "max_hold": "最大持有期",
+    "entry_prob": "入场概率",
+    "exit_prob": "出场概率",
+    "cooldown": "冷却期",
+    "stop_loss": "止损",
+    "take_profit": "止盈",
+    "trailing_stop": "移动止损"
+  },
+  "labelParams": {
+    "horizon": "周期",
+    "window": "窗口",
+    "threshold": "阈值"
+  },
+  "splitterParams": {
+    "window_len": "窗口长度",
+    "test_len": "测试长度",
+    "step": "步长",
+    "min_len": "最小训练长度",
+    "n_splits": "分割数",
+    "purge_len": "清洗长度",
+    "embargo_len": "禁运长度"
+  },
+  "returnsParams": {
+    "risk_free": "无风险利率",
+    "n_trials": "试验次数 (压缩夏普)",
+    "omega_threshold": "欧米伽阈值",
+    "window": "窗口"
+  },
+  "positionSizing": {
+    "fixed": "固定",
+    "kelly": "凯利公式",
+    "fixed_fractional": "固定分数",
+    "vol_target": "波动率目标"
+  }
+}

@@ -1,0 +1,67 @@
+{
+  "topMenu": {
+    "file": "File",
+    "navigate": "Navigate",
+    "view": "View",
+    "help": "Help"
+  },
+  "fileMenu": {
+    "newWorkspace": "New Workspace",
+    "openWorkspace": "Open Workspace",
+    "saveWorkspace": "Save Workspace",
+    "exportWorkspace": "Export Workspace",
+    "importWorkspace": "Import Workspace",
+    "exit": "Exit"
+  },
+  "navigateMenu": {
+    "marketsAndData": "Markets & Data",
+    "stockScreener": "Stock Screener",
+    "economics": "Economics",
+    "dbnomics": "DBnomics",
+    "akshareData": "AKShare Data",
+    "asiaMarkets": "Asia Markets",
+    "relationshipMap": "Relationship Map",
+    "tradingAndPortfolio": "Trading & Portfolio",
+    "equityTrading": "Equity Trading",
+    "alphaArena": "Alpha Arena",
+    "polymarket": "Polymarket",
+    "derivativesPricing": "Derivatives Pricing",
+    "watchlist": "Watchlist",
+    "researchAndIntelligence": "Research & Intelligence",
+    "equityResearch": "Equity Research",
+    "aiQuantLab": "AI Quant Lab",
+    "geopolitics": "Geopolitics",
+    "maritimeIntelligence": "Maritime Intelligence",
+    "3dVisualization": "3D Visualization",
+    "factorHub": "FactorHub (A-Share)",
+    "futureAgent": "FutureAgent (Futures AI)",
+    "tools": "Tools",
+    "agentConfig": "Agent Config",
+    "mcpServers": "MCP Servers",
+    "dataSources": "Data Sources",
+    "dataMapping": "Data Mapping",
+    "reportBuilder": "Report Builder",
+    "excelWorkbook": "Excel Workbook",
+    "tradeVisualization": "Trade Visualization",
+    "monitoring": "Monitoring",
+    "notes": "Notes",
+    "settings": "Settings",
+    "communityAndSupport": "Community & Support",
+    "forum": "Forum",
+    "marketplace": "Marketplace",
+    "documentation": "Documentation",
+    "supportTickets": "Support Tickets"
+  },
+  "viewMenu": {
+    "fullscreen": "Fullscreen",
+    "zoomIn": "Zoom In",
+    "zoomOut": "Zoom Out",
+    "resetZoom": "Reset Zoom",
+    "toggleTheme": "Toggle Theme"
+  },
+  "helpMenu": {
+    "aboutFincept": "About Fincept",
+    "checkForUpdates": "Check for Updates",
+    "logout": "Logout"
+  }
+}

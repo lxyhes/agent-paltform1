@@ -1,0 +1,118 @@
+{
+  "title": "AI 智能体",
+  "tabs": {
+    "quick": "快捷",
+    "create": "创建",
+    "manage": "管理",
+    "compete": "竞赛"
+  },
+  "model": {
+    "label": "模型",
+    "configureKeys": "在设置 → LLM 配置中配置 API 密钥",
+    "gpt4oMini": "GPT-4o Mini (请在设置中配置)",
+    "claudeSonnet": "Claude Sonnet 4 (请在设置中配置)",
+    "geminiFlash": "Gemini 2.0 Flash (请在设置中配置)"
+  },
+  "buttons": {
+    "analyze": "分析",
+    "signal": "信号",
+    "risk": "风险",
+    "compete": "竞赛",
+    "execute": "执行"
+  },
+  "analysisType": {
+    "quick": "快速",
+    "comprehensive": "全面",
+    "deep": "深度"
+  },
+  "strategy": {
+    "momentum": "动量",
+    "breakout": "突破",
+    "reversal": "反转",
+    "trend_following": "趋势"
+  },
+  "messages": {
+    "addModelsForCompetition": "添加 2 个以上模型以进行多模型竞赛",
+    "error": "错误",
+    "noConfiguredKeys": "未配置 API 密钥",
+    "needTwoModels": "需要至少 2 个配置的模型才能开始竞赛"
+  },
+  "results": {
+    "marketAnalysis": "市场分析",
+    "tradeSignal": "交易信号",
+    "riskAssessment": "风险评估",
+    "multiModelCompetition": "多模型竞赛",
+    "tradeExecuted": "交易已执行",
+    "consensus": "共识",
+    "models": "模型"
+  },
+  "leaderboard": {
+    "title": "排行榜",
+    "pnl": "盈亏",
+    "winRate": "胜率",
+    "trades": "交易",
+    "loading": "加载排行榜中...",
+    "noModels": "暂无模型。创建竞赛以开始追踪。"
+  },
+  "config": {
+    "basicConfiguration": "基础配置",
+    "llmConfiguration": "LLM 配置",
+    "tradingConfiguration": "交易配置",
+    "safetyLimits": "安全限制",
+    "takeProfitStopLoss": "止盈/止损",
+    "agentName": "智能体名称",
+    "agentNamePlaceholder": "我的交易智能体",
+    "agentType": "智能体类型",
+    "description": "描述（可选）",
+    "provider": "提供商",
+    "model": "模型",
+    "temperature": "温度",
+    "tradingSymbols": "交易标的（逗号分隔）",
+    "tradingSymbolsPlaceholder": "BTC/USD, ETH/USD",
+    "enableAutoTrading": "启用自动交易（Alpha Arena 模式）",
+    "autoTradingDescription": "智能体将每隔几分钟自动执行交易",
+    "executionInterval": "执行间隔（秒）",
+    "executionIntervalDescription": "智能体做出交易决策的频率（Alpha Arena 使用 180 秒）",
+    "maxPositionSize": "最大仓位（占组合百分比）",
+    "maxLeverage": "最大杠杆",
+    "maxDrawdown": "最大回撤（熔断器）",
+    "maxDrawdownDescription": "如果回撤超过此值，自动交易将停止",
+    "maxDailyLoss": "最大日亏损",
+    "minConfidence": "最低执行置信度",
+    "minConfidenceDescription": "仅执行高于此置信度的交易",
+    "maxOpenPositions": "最大持仓数",
+    "dynamicTPSL": "动态止盈/止损（基于波动率）",
+    "dynamicTPSLDescription": "Alpha Arena 风格 - 根据当前市场波动率调整止盈/止损",
+    "riskRewardRatio": "风险/收益比",
+    "stopLossPercent": "止损百分比",
+    "takeProfitPercent": "止盈百分比",
+    "useTrailingStop": "使用追踪止损",
+    "useTrailingStopDescription": "价格有利移动时锁定利润",
+    "trailingPercent": "追踪距离百分比",
+    "advancedOptions": "高级选项",
+    "enableMemory": "启用记忆",
+    "enableMemoryDescription": "智能体记住过去的决策并从中学习",
+    "enableKnowledgeBase": "启用知识库",
+    "enableKnowledgeBaseDescription": "访问历史市场数据和模式",
+    "customInstructions": "自定义指令（每行一条）",
+    "customInstructionsPlaceholder": "始终使用风险管理\n切勿在低交易量时交易\n专注于高置信度设置",
+    "createAgent": "创建智能体",
+    "creatingAgent": "创建智能体中...",
+    "agentTypes": {
+      "market_analyst": "市场分析师",
+      "trading_strategy": "交易策略",
+      "risk_manager": "风险管理",
+      "portfolio_manager": "投资组合管理",
+      "sentiment_analyst": "情绪分析"
+    },
+    "providers": {
+      "openai": "OpenAI",
+      "anthropic": "Anthropic",
+      "google": "Google",
+      "groq": "Groq（快速且免费）",
+      "deepseek": "DeepSeek",
+      "xai": "xAI (Grok)",
+      "ollama": "Ollama（本地）"
+    }
+  }
+}

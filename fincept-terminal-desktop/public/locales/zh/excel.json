@@ -1,0 +1,11 @@
+{
+  "title": "Excel集成",
+  "toolbar": {
+    "export": "导出",
+    "history": "历史",
+    "import": "导入",
+    "revert": "恢复",
+    "save": "保存",
+    "snapshot": "快照"
+  }
+}

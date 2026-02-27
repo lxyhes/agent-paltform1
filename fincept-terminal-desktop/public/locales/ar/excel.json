@@ -1,0 +1,11 @@
+{
+  "title": "تكامل إكسل",
+  "toolbar": {
+    "save": "حفظ",
+    "import": "[AR] IMPORT",
+    "export": "[AR] EXPORT",
+    "snapshot": "[AR] SNAPSHOT",
+    "history": "[AR] HISTORY",
+    "revert": "[AR] REVERT"
+  }
+}

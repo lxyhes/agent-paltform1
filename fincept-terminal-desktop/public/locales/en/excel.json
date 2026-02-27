@@ -1,0 +1,11 @@
+{
+  "title": "EXCEL SPREADSHEET",
+  "toolbar": {
+    "save": "SAVE",
+    "import": "IMPORT",
+    "export": "EXPORT",
+    "snapshot": "SNAPSHOT",
+    "history": "HISTORY",
+    "revert": "REVERT"
+  }
+}

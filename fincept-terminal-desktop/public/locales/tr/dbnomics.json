@@ -1,0 +1,8 @@
+{
+  "title": "DBnomics Verileri",
+  "toolbar": {
+    "fetch": "[TR] FETCH",
+    "refresh": "[TR] REFRESH",
+    "export": "[TR] EXPORT"
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "title": "Integrasi Excel",
+  "toolbar": {
+    "save": "Simpan",
+    "import": "[ID] IMPORT",
+    "export": "[ID] EXPORT",
+    "snapshot": "[ID] SNAPSHOT",
+    "history": "[ID] HISTORY",
+    "revert": "[ID] REVERT"
+  }
+}

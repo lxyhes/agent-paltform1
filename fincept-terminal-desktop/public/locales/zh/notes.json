@@ -1,0 +1,18 @@
+{
+  "header": {
+    "favorites": "收藏",
+    "refresh": "刷新",
+    "total": "总计",
+    "viewReminders": "查看即将到期的提醒",
+    "words": "字数"
+  },
+  "title": "笔记",
+  "toolbar": {
+    "archived": "已归档",
+    "favorites": "收藏",
+    "filters": "筛选",
+    "newNote": "新建笔记",
+    "search": "搜索笔记、标签、股票代码...",
+    "templates": "模板"
+  }
+}

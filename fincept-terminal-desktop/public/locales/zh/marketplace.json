@@ -1,0 +1,35 @@
+{
+  "title": "市场",
+  "header": {
+    "browse": "浏览",
+    "myPurchases": "我的购买",
+    "upload": "上传",
+    "myDatasets": "我的数据集",
+    "analytics": "分析",
+    "pricing": "定价",
+    "datasetsAvailable": "可用数据集",
+    "myUploads": "我的上传"
+  },
+  "buttons": {
+    "addToCart": "加入购物车",
+    "inCart": "✓ 已在购物车",
+    "viewDetails": "查看详情",
+    "backToMarketplace": "返回市场",
+    "loading": "⟳ 加载中...",
+    "refresh": "🔄 刷新"
+  },
+  "product": {
+    "rating": "评分",
+    "description": "产品描述",
+    "users": "用户"
+  },
+  "cart": {
+    "empty": "购物车为空",
+    "title": "购物车",
+    "items": "商品"
+  },
+  "guest": {
+    "title": "市场需要注册账户",
+    "message": "游客用户无法访问市场功能。请注册以上传、购买和交易数据集。"
+  }
+}

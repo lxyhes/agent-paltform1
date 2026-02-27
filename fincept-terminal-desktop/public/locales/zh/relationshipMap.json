@@ -1,0 +1,13 @@
+{
+  "title": "关系图谱",
+  "search": {
+    "placeholder": "输入股票代码 (例如: AAPL, TSLA, GOOGL)..."
+  },
+  "loading": {
+    "title": "加载中",
+    "subtitle": "从 SEC Edgar + Yahoo Finance 获取数据"
+  },
+  "error": {
+    "title": "错误"
+  }
+}

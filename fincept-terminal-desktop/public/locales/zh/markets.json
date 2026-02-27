@@ -1,0 +1,31 @@
+{
+  "auto": "自动",
+  "change": "涨跌",
+  "dataProvider": "数据由 Yahoo Finance API 提供",
+  "globalMarkets": "全球市场",
+  "help": "帮助",
+  "high": "最高",
+  "lastUpdate": "最后更新",
+  "live": "实时",
+  "liveData": "实时数据",
+  "loading": {
+    "description": "Setting up database and market data connections...",
+    "note": "This may take a few moments on first launch",
+    "title": "Initializing Markets Terminal"
+  },
+  "low": "最低",
+  "marketTerminalLive": "市场终端 - 实时数据",
+  "name": "名称",
+  "noData": "无数据",
+  "off": "关",
+  "on": "开",
+  "percentChange": "涨跌%",
+  "price": "价格",
+  "realtimeUpdates": "实时更新",
+  "refresh": "刷新",
+  "regionalMarketsLive": "区域市场 - 实时数据",
+  "startTour": "开始交互式导览",
+  "symbol": "代码",
+  "tabName": "实时市场",
+  "updating": "更新中"
+}

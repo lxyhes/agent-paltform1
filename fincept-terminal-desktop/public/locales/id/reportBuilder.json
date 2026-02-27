@@ -1,0 +1,19 @@
+{
+  "title": "Pembuat Laporan",
+  "header": {
+    "load": "[ID] Load",
+    "save": "[ID] Save",
+    "saving": "[ID] Saving...",
+    "exportPdf": "[ID] Export PDF",
+    "generating": "[ID] Generating..."
+  },
+  "components": {
+    "title": "[ID] ADD COMPONENTS"
+  },
+  "layout": {
+    "title": "[ID] LAYOUT"
+  },
+  "settings": {
+    "title": "[ID] SETTINGS"
+  }
+}

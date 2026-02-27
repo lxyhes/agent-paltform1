@@ -1,0 +1,19 @@
+{
+  "title": "REPORT BUILDER",
+  "header": {
+    "load": "Load",
+    "save": "Save",
+    "saving": "Saving...",
+    "exportPdf": "Export PDF",
+    "generating": "Generating..."
+  },
+  "components": {
+    "title": "ADD COMPONENTS"
+  },
+  "layout": {
+    "title": "LAYOUT"
+  },
+  "settings": {
+    "title": "SETTINGS"
+  }
+}

@@ -1,0 +1,117 @@
+{
+  "title": "AKShare 数据浏览器",
+  "subtitle": "400+ 金融数据接口",
+  "description": "访问涵盖债券、衍生品、经济学、基金和另类数据的综合金融数据，覆盖中国及全球市场。",
+  "dataSources": {
+    "title": "数据源",
+    "bonds": {
+      "name": "债券",
+      "description": "中国及国际债券市场、收益率曲线、政府及企业债券"
+    },
+    "derivatives": {
+      "name": "衍生品",
+      "description": "期权、期货、希腊字母、波动率、中国交易所价差"
+    },
+    "chinaEconomics": {
+      "name": "中国经济",
+      "description": "中国宏观经济指标：GDP、CPI、PPI、PMI、货币供应量、贸易数据"
+    },
+    "globalEconomics": {
+      "name": "全球经济",
+      "description": "美国、欧元区、英国、日本、澳大利亚、加拿大宏观数据及全球指标"
+    },
+    "funds": {
+      "name": "基金",
+      "description": "ETF分析、共同基金、基金评级、风险指标、资金流向"
+    },
+    "alternative": {
+      "name": "另类数据",
+      "description": "空气质量、碳交易、能源、房地产、汽车销售、情绪指标"
+    },
+    "analysis": {
+      "name": "市场分析",
+      "description": "技术分析、市场广度、板块轮动、聪明钱"
+    }
+  },
+  "endpoints": {
+    "title": "接口",
+    "search": "搜索接口...",
+    "available": "{{count}} 个可用接口",
+    "noResults": "没有匹配的接口"
+  },
+  "data": {
+    "loading": "加载中...",
+    "noData": "无数据返回",
+    "records": "{{count}} 条记录",
+    "showing": "显示前 {{shown}} 条，共 {{total}} 条",
+    "queryFailed": "查询失败"
+  },
+  "actions": {
+    "refresh": "刷新",
+    "download": "下载 CSV",
+    "copy": "复制 JSON",
+    "table": "表格",
+    "json": "JSON"
+  },
+  "panels": {
+    "favorites": "收藏",
+    "history": "查询历史",
+    "noFavorites": "暂无收藏。点击任意接口的书签图标添加到此处。",
+    "noHistory": "暂无查询记录"
+  },
+  "categories": {
+    "chineseBondMarket": "中国债券市场",
+    "yieldCurves": "收益率曲线",
+    "governmentBonds": "政府债券",
+    "corporateBonds": "企业债券",
+    "convertibleBonds": "可转债",
+    "internationalBonds": "国际债券",
+    "bondIndices": "债券指数",
+    "ratings": "评级",
+    "options": "期权",
+    "futures": "期货",
+    "greeks": "希腊字母",
+    "volatility": "波动率",
+    "spreads": "价差",
+    "inventory": "库存",
+    "gdp": "GDP",
+    "inflation": "通胀",
+    "pmi": "PMI",
+    "moneySupply": "货币供应",
+    "trade": "贸易",
+    "industrial": "工业",
+    "consumer": "消费",
+    "fiscal": "财政",
+    "banking": "银行",
+    "realEstate": "房地产",
+    "us": "美国",
+    "eurozone": "欧元区",
+    "uk": "英国",
+    "japan": "日本",
+    "australia": "澳大利亚",
+    "canada": "加拿大",
+    "switzerland": "瑞士",
+    "globalIndices": "全球指数",
+    "commodities": "大宗商品",
+    "etf": "ETF",
+    "mutualFunds": "共同基金",
+    "fundRankings": "基金排名",
+    "riskMetrics": "风险指标",
+    "fundFlows": "资金流向",
+    "privateEquity": "私募股权",
+    "airQuality": "空气质量",
+    "carbonTrading": "碳交易",
+    "energy": "能源",
+    "autoSales": "汽车销售",
+    "movies": "电影",
+    "demographics": "人口统计",
+    "sentiment": "情绪",
+    "rankings": "排名"
+  },
+  "welcome": {
+    "title": "AKShare 数据浏览器",
+    "description": "访问 400+ 金融数据接口，涵盖债券、衍生品、经济学、基金和另类数据，覆盖中国及全球市场。",
+    "selectSource": "选择数据源浏览接口",
+    "categories": "{{count}} 个分类"
+  }
+}

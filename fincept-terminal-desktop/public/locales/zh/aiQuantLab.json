@@ -1,0 +1,167 @@
+{
+  "actions": {
+    "refreshStatus": "刷新状态"
+  },
+  "backtesting": {
+    "annualReturn": "年化收益",
+    "avgLoss": "平均亏损",
+    "avgWin": "平均盈利",
+    "benchmark": "基准",
+    "commission": "手续费 (%)",
+    "configuration": "回测配置",
+    "description": "使用历史数据测试交易策略",
+    "detailedResults": "详细结果",
+    "endDate": "结束日期",
+    "error": "回测错误",
+    "export": "导出",
+    "initialCapital": "初始资金 (USD)",
+    "instruments": "标的",
+    "maxDrawdown": "最大回撤",
+    "noResults": "暂无回测结果",
+    "noResultsDescription": "配置策略参数并运行回测以查看绩效指标和交易分析",
+    "performanceMetrics": "绩效指标",
+    "placeholder": {
+      "benchmark": "SPY"
+    },
+    "portfolioSettings": "组合设置",
+    "profitableTrades": "盈利交易",
+    "results": "回测结果",
+    "runBacktest": "运行回测",
+    "running": "运行中...",
+    "sharpeRatio": "夏普比率",
+    "slippage": "滑点 (%)",
+    "startDate": "开始日期",
+    "strategies": {
+      "enhancedIndexing": "Enhanced Indexing",
+      "topkDropout": "Top-K Dropout",
+      "weightBased": "Weight-Based"
+    },
+    "strategyType": "策略类型",
+    "title": "策略回测",
+    "topK": "Top K 持仓",
+    "totalTrades": "总交易数",
+    "tradeStatistics": "交易统计",
+    "volatility": "波动率",
+    "winRate": "胜率"
+  },
+  "descriptions": {
+    "backtesting": "使用 vectorbt 进行策略回测",
+    "cfaQuant": "CFA 量化方法",
+    "factorDiscovery": "基于 RD-Agent 的 AI 驱动因子挖掘",
+    "ffnAnalytics": "使用 ffn 进行金融分析",
+    "fortitudo": "投资组合优化",
+    "functime": "时间序列预测",
+    "liveSignals": "实时交易信号和监控",
+    "modelLibrary": "管理和部署量化模型",
+    "statsmodels": "统计建模和分析"
+  },
+  "factorDiscovery": {
+    "apiKey": "OpenAI API 密钥",
+    "apiKeyDescription": "AI 驱动因子生成所需",
+    "bestIC": "最佳 IC",
+    "budget": "预算 (USD)",
+    "copied": "已复制到剪贴板！",
+    "copy": "复制",
+    "deployToLive": "部署到实盘交易",
+    "discoveredFactors": "已发现因子",
+    "elapsedTime": "已用时间",
+    "errors": {
+      "miningFailed": "因子挖掘失败：",
+      "missingFields": "请提供任务描述和 OpenAI API 密钥",
+      "startError": "启动因子挖掘错误：",
+      "startFailed": "启动因子挖掘失败：",
+      "unknown": "未知错误"
+    },
+    "examples": {
+      "crossAsset": "寻找商品跨资产交易的相关性信号",
+      "meanReversion": "发现加密货币市场的均值回归信号",
+      "momentum": "寻找科技股票中 IC 较高的盈利动量因子",
+      "title": "示例",
+      "volatility": "生成基于波动率的风险管理因子"
+    },
+    "export": "导出",
+    "factorId": "因子 ID",
+    "factorImplementation": "因子实现",
+    "factorsGenerated": "已生成因子",
+    "factorsTested": "已测试因子",
+    "ic": "IC",
+    "markets": {
+      "cn": "中国 A 股",
+      "crypto": "加密货币",
+      "us": "美国市场"
+    },
+    "metrics": {
+      "annualReturn": "年化收益",
+      "informationCoefficient": "信息系数",
+      "maxDrawdown": "最大回撤",
+      "sharpeRatio": "夏普比率",
+      "winRate": "胜率"
+    },
+    "mining": "挖掘中...",
+    "noFactors": "尚未发现因子",
+    "noFactorsDescription": "配置研究目标并开始因子挖掘以自动发现盈利交易信号",
+    "performanceMetrics": "绩效指标",
+    "placeholders": {
+      "apiKey": "sk-proj-...",
+      "taskDescription": "描述您想要发现的因子类型..."
+    },
+    "progress": "进度",
+    "researchObjective": "研究目标",
+    "return": "收益",
+    "sharpe": "夏普",
+    "start": "开始",
+    "status": {
+      "starting": "开始因子挖掘..."
+    },
+    "subtitle": "AI 驱动的盈利交易因子发现",
+    "targetMarket": "目标市场",
+    "taskStatus": "任务状态",
+    "title": "自主因子挖掘"
+  },
+  "status": {
+    "qlib": "QLIB",
+    "rdAgent": "RD-AGENT"
+  },
+  "subtitle": "Microsoft Qlib + RD-Agent • 自主因子挖掘与模型库",
+  "title": "AI 量化实验室",
+  "views": {
+    "backtesting": "回测",
+    "cfaQuant": "CFA 量化",
+    "factorDiscovery": "因子发现",
+    "ffnAnalytics": "FFN 分析",
+    "fortitudo": "Fortitudo",
+    "functime": "Functime",
+    "liveSignals": "实时信号",
+    "modelLibrary": "模型库",
+    "statsmodels": "Statsmodels"
+  },
+  "modelLibrary": {
+    "title": "模型库",
+    "availableModels": "个预训练模型可用",
+    "refresh": "刷新模型",
+    "modelType": "模型类型",
+    "allModels": "所有模型",
+    "treeBased": "树模型",
+    "neuralNetworks": "神经网络",
+    "loading": "加载模型中...",
+    "noModels": "未找到模型",
+    "modelId": "模型 ID",
+    "gradientBoosting": "梯度提升",
+    "deepLearning": "深度学习",
+    "keyFeatures": "核心特性",
+    "useCases": "使用场景",
+    "predictionConfig": "预测配置",
+    "instruments": "标的（逗号分隔）",
+    "instrumentsPlaceholder": "AAPL,MSFT,GOOGL",
+    "startDate": "开始日期",
+    "endDate": "结束日期",
+    "predictionResults": "预测结果",
+    "runningPredictions": "运行预测中...",
+    "runPredictions": "运行预测",
+    "details": "详情",
+    "noModelSelected": "未选择模型",
+    "selectModelDescription": "从库中选择一个模型以查看详情并运行预测",
+    "tree": "树",
+    "neural": "神经"
+  }
+}

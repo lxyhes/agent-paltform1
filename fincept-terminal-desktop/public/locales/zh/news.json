@@ -1,0 +1,125 @@
+{
+  "title": "新闻",
+  "search": {
+    "placeholder": "搜索标题、来源、代码..."
+  },
+  "tabs": {
+    "all": "全部",
+    "markets": "市场",
+    "tech": "科技",
+    "economy": "经济",
+    "energy": "能源",
+    "banking": "银行",
+    "crypto": "加密",
+    "geopolitics": "地缘政治"
+  },
+  "article": {
+    "detail": "文章详情",
+    "close": "关闭",
+    "openInBrowser": "在浏览器中打开",
+    "copy": "复制链接",
+    "aiAnalyze": "AI 分析",
+    "analyzing": "分析中...",
+    "aiPoweredAnalysis": "AI 智能分析",
+    "credits": "积分",
+    "remaining": "剩余",
+    "keyPoints": "要点",
+    "sentiment": "情绪",
+    "score": "评分",
+    "intensity": "强度",
+    "confidence": "置信度",
+    "marketImpact": "市场影响",
+    "urgency": "紧急度",
+    "riskLevel": "风险等级",
+    "tradingImplications": "交易影响",
+    "relatedTickers": "相关代码",
+    "impact": "影响"
+  },
+  "sentiment": {
+    "bullish": "看涨",
+    "bearish": "看跌",
+    "neutral": "中性"
+  },
+  "priority": {
+    "flash": "突发",
+    "urgent": "紧急",
+    "breaking": "快讯",
+    "routine": "常规"
+  },
+  "impact": {
+    "high": "高",
+    "medium": "中",
+    "low": "低"
+  },
+  "categories": {
+    "markets": "市场",
+    "market": "市场",
+    "tech": "科技",
+    "technology": "科技",
+    "economy": "经济",
+    "economic": "经济",
+    "energy": "能源",
+    "banking": "银行",
+    "crypto": "加密",
+    "cryptocurrency": "加密",
+    "geopolitics": "地缘政治",
+    "regulatory": "监管",
+    "regulation": "监管",
+    "earnings": "财报",
+    "all": "全部"
+  },
+  "marketSentiment": {
+    "title": "市场情绪",
+    "bullish": "看涨",
+    "bearish": "看跌",
+    "neutral": "中性",
+    "netScore": "净评分"
+  },
+  "feedStats": {
+    "title": "Feed统计",
+    "articles": "文章",
+    "sources": "源",
+    "topics": "话题",
+    "updating": "更新中"
+  },
+  "categories_section": {
+    "title": "分类"
+  },
+  "activeSources": {
+    "title": "活跃来源"
+  },
+  "header": {
+    "live": "实时",
+    "refresh": "刷新",
+    "loading": "加载中",
+    "record": "录制",
+    "total": "总计",
+    "showing": "显示",
+    "autoRefresh": "自动刷新",
+    "minutes": "分钟",
+    "articles": "文章",
+    "alerts": "预警",
+    "updating": "更新中",
+    "activeSources": "活跃来源"
+  },
+  "sidebar": {
+    "marketSentiment": "市场情绪",
+    "bull": "看涨",
+    "bear": "看跌",
+    "neutral": "中性",
+    "netScore": "净评分",
+    "feedStatistics": "Feed统计",
+    "categories": "分类",
+    "noData": "暂无数据"
+  },
+  "messages": {
+    "noArticlesFound": "未找到文章",
+    "loadingNews": "加载新闻中...",
+    "noData": "暂无数据"
+  },
+  "status": {
+    "feeds": "源",
+    "sentiment": "情绪",
+    "live": "实时"
+  }
+}

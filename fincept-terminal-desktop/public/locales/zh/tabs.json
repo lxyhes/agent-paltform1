@@ -1,0 +1,16 @@
+{
+  "navigation": {
+    "backtesting": "回测",
+    "chat": "AI聊天",
+    "dashboard": "仪表板",
+    "markets": "市场",
+    "news": "新闻",
+    "portfolio": "投资组合",
+    "profile": "个人资料",
+    "trading": "加密货币交易",
+    "nodes": "节点编辑器",
+    "code": "代码编辑器",
+    "factorhub": "A股因子分析",
+    "futureAgent": "期货AI交易"
+  }
+}
